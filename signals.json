@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T21:22:23.393602+00:00",
-  "ok_sources": 14,
-  "fail_sources": 4,
-  "count": 96,
+  "generated_at": "2026-11-30T15:20:45.959430+00:00",
+  "ok_sources": 15,
+  "fail_sources": 3,
+  "count": 104,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -76,9 +76,8 @@
     {
       "name": "MarTech.org",
       "cat": "general",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 8
     },
     {
       "name": "WebKit Blog (ITP / Safari)",
@@ -124,6 +123,46 @@
     {
       "id": "live-Tim Hutton-0",
       "cat": "sgtm",
+      "date": "2026-11-30",
+      "title": "BigQuery Cross-Cloud Connections",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/bigquery-cross-cloud-connections-693ee4e10dd1?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-11-30",
+      "title": "Are we chasing AI visibility at the expense of business results?",
+      "summary": "Every AI visibility gap looks like a content opportunity. But which ones are worth pursuing? The post Are we chasing AI visibility at the expense of business results? appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-11-30",
+      "title": "Updating technical and engagement strategies for email",
+      "summary": "Email deliverability now requires strict authentication protocols and active subscriber pruning to maintain sender reputation and inbox placement. The post Updating technical and engagement strategies for email appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/updating-technical-and-engagement-strategies-for-email/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-11-30",
+      "title": "Your 2027 martech budget: What to cut and what to protect",
+      "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills. The post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-1",
+      "cat": "sgtm",
       "date": "2026-11-27",
       "title": "How to Give Users Access to Only Certain Tables in BigQuery",
       "summary": "(no summary — open source)",
@@ -132,7 +171,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-11-26",
       "title": "Firebase Agent Skills Let Coding Agents Edit GA4 App Tracking",
@@ -149,6 +188,36 @@
       "summary": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use BigQuery Omni. This feature is generally a",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#November_25_2026",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-11-25",
+      "title": "The more AI can do, the more marketers need to know",
+      "summary": "Faster execution comes with new risks. Here's why marketers need strategic thinking, AI guardrails, and technical knowledge to make better decisions. The post The more AI can do, the more marketers need to know appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-4",
+      "cat": "general",
+      "date": "2026-11-25",
+      "title": "How to create expert content your competitors can’t copy",
+      "summary": "Use video interviews to capture the professional judgment, real customer stories, and personal perspectives that AI cannot provide. The post How to create expert content your competitors can’t copy appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-5",
+      "cat": "general",
+      "date": "2026-11-25",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "Does anyone like the chatbots on B2B websites? They're nothing more than over-powered search bars, but somehow nowhere near as useful. The post The latest AI-powered martech news and releases appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
       "live": true
     },
     {
@@ -172,13 +241,33 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-11-24",
       "title": "Adobe’s AI Features Keep Landing",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/adobes-ai-features-keep-landing-59d7bbe63bb1?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-6",
+      "cat": "general",
+      "date": "2026-11-24",
+      "title": "What you need to know about ChatGPT ads vs. Google Ads",
+      "summary": "B2B tests show comparable CPCs to Google but weaker engagement, limited conversions, and less control of targeting and optimization. The post What you need to know about ChatGPT ads vs. Google Ads appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-7",
+      "cat": "general",
+      "date": "2026-11-24",
+      "title": "3 ways neglecting your brand undermines sales",
+      "summary": "Skipping brand building doesn't save money. It creates marketing debt that makes generating sales harder and costlier when you need them most. The post 3 ways neglecting your brand undermines sales appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/3-ways-neglecting-your-brand-undermines-sales/",
       "live": true
     },
     {
@@ -192,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-11-23",
       "title": "BigQuery Working Examples: AI.RANK",
@@ -212,7 +301,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-11-20",
       "title": "Apache Iceberg’s REST Catalog Just Got a Standard Way to Express Row and Column Security",
@@ -232,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-19",
       "title": "How to Connect BigQuery to Knowledge Catalog: Automatic Sync From Pipelines, Plus Adding Business…",
@@ -282,23 +371,13 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-11-18",
       "title": "BigQuery Working Examples: AI.SCORE",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/bigquery-working-examples-ai-score-9815ba599185?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-18",
-      "title": "BigQuery’s Conversation Logging for AI Agents Reached General Availability",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/bigquerys-conversation-logging-for-ai-agents-reached-general-availability-0529ac5682bb?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
