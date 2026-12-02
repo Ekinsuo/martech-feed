@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T22:33:11.127222+00:00",
+  "generated_at": "2026-12-02T11:52:40.772892+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 105,
+  "count": 106,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "name": "BigQuery ML Revision History",
@@ -121,6 +121,46 @@
   ],
   "signals": [
     {
+      "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-02",
+      "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/google-analytics-ip-addresses-will-flow-to-linked-google-ads-accounts-from-1-february-2027-494d1456cf80?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-1",
+      "cat": "sgtm",
+      "date": "2026-12-02",
+      "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/search-console-adds-clicks-and-ctr-for-ai-overviews-and-ai-mode-28b87d3f8b4e?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-2",
+      "cat": "sgtm",
+      "date": "2026-12-02",
+      "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/how-to-connect-bigquery-to-amazon-s3-with-a-cross-cloud-connection-86e5c0597583?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-BigQuery Release Notes-0",
+      "cat": "bigquery",
+      "date": "2026-12-01",
+      "title": "December 01, 2026",
+      "summary": "Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Drive ObjectR",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
+      "live": true
+    },
+    {
       "id": "live-MarTech.org-0",
       "cat": "general",
       "date": "2026-12-01",
@@ -181,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-0",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-11-30",
       "title": "BigQuery Cross-Cloud Connections",
@@ -221,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-11-27",
       "title": "How to Give Users Access to Only Certain Tables in BigQuery",
@@ -231,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-11-26",
       "title": "Firebase Agent Skills Let Coding Agents Edit GA4 App Tracking",
@@ -271,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-11-24",
       "title": "Adobe’s AI Features Keep Landing",
@@ -291,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-23",
       "title": "BigQuery Working Examples: AI.RANK",
@@ -311,16 +351,6 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
-      "cat": "sgtm",
-      "date": "2026-11-20",
-      "title": "Apache Iceberg’s REST Catalog Just Got a Standard Way to Express Row and Column Security",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/apache-icebergs-rest-catalog-just-got-a-standard-way-to-express-row-and-column-security-3beafb994574?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
       "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-11-19",
@@ -328,16 +358,6 @@
       "summary": "Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, including Identity-Aware Proxy (IAP) policy hints for tool enablement and human-in-the-loop (HITL) controls, as well as provider metad",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#November_19_2026",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-19",
-      "title": "How to Connect BigQuery to Knowledge Catalog: Automatic Sync From Pipelines, Plus Adding Business…",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/how-to-connect-bigquery-to-knowledge-catalog-automatic-sync-from-pipelines-plus-adding-business-b2d07e55a6ce?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
@@ -378,16 +398,6 @@
       "summary": "API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now reference Google API backends on different hosts, for example the global aiplatform.googleapis.com endpoint and a regional endpoin",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#November_18_2026",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-6",
-      "cat": "sgtm",
-      "date": "2026-11-18",
-      "title": "BigQuery Working Examples: AI.SCORE",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/bigquery-working-examples-ai-score-9815ba599185?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
