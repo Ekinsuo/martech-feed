@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T11:52:40.772892+00:00",
+  "generated_at": "2026-12-03T03:45:07.706192+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 106,
+  "count": 105,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "BigQuery ML Revision History",
@@ -121,6 +121,16 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-02",
+      "title": "December 02, 2026",
+      "summary": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring , api-gateway-backend-security-and-rate-limiting , api-gateway-mcp-server , and a",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "live": true
+    },
+    {
       "id": "live-Tim Hutton-0",
       "cat": "sgtm",
       "date": "2026-12-02",
@@ -151,17 +161,57 @@
       "live": true
     },
     {
-      "id": "live-BigQuery Release Notes-0",
-      "cat": "bigquery",
-      "date": "2026-12-01",
-      "title": "December 01, 2026",
-      "summary": "Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Drive ObjectR",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-02",
+      "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+      "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-02",
+      "title": "4 soft skills critical for SEOs in 2027",
+      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-02",
+      "title": "What it really costs to reach someone else’s audience",
+      "summary": "Influencers, PR, and native advertising can expand your reach, but access comes with trade-offs in credibility, control, and trust. The post What it really costs to reach someone else’s audience appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-02",
+      "title": "Your customer journey wasn’t built for AI assistants",
+      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
+      "cat": "general",
+      "date": "2026-12-01",
+      "title": "December 01, 2026",
+      "summary": "BigQuery Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Driv",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_01_2026",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-01",
       "title": "Email marketing faces a reckoning with AI in 2027",
@@ -171,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-01",
       "title": "Why adding marketing priorities means dropping others",
@@ -181,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-01",
       "title": "How to use customer segmentation to manage price increases",
@@ -191,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-01",
       "title": "Dear CMO, you’ve optimized martech for IT, not growth",
@@ -201,17 +251,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "Stop trying to write the perfect AI prompt",
-      "summary": "Apply a 4-step iterative approach that helps marketers refine outputs, uncover missing requirements, and improve campaign performance. The post Stop trying to write the perfect AI prompt appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/stop-trying-to-write-the-perfect-ai-prompt/",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -228,36 +268,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/bigquery-cross-cloud-connections-693ee4e10dd1?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-11-30",
-      "title": "Are we chasing AI visibility at the expense of business results?",
-      "summary": "Every AI visibility gap looks like a content opportunity. But which ones are worth pursuing? The post Are we chasing AI visibility at the expense of business results? appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-11-30",
-      "title": "Updating technical and engagement strategies for email",
-      "summary": "Email deliverability now requires strict authentication protocols and active subscriber pruning to maintain sender reputation and inbox placement. The post Updating technical and engagement strategies for email appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/updating-technical-and-engagement-strategies-for-email/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-11-30",
-      "title": "Your 2027 martech budget: What to cut and what to protect",
-      "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills. The post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
       "live": true
     },
     {
@@ -281,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -301,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -321,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -341,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -351,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-11-19",
       "title": "November 19, 2026",
@@ -391,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-18",
       "title": "November 18, 2026",
@@ -481,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-11-17",
       "title": "November 17, 2026",
@@ -521,7 +531,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-16",
       "title": "November 16, 2026",
@@ -551,7 +561,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-15",
       "title": "November 15, 2026",
@@ -561,13 +571,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-15",
-      "cat": "general",
+      "id": "live-Looker Release Notes-5",
+      "cat": "looker",
       "date": "2026-11-13",
       "title": "November 13, 2026",
-      "summary": "Access Approval Feature Cloud Quotas is generally available ( GA ). Access Transparency Feature Cloud Quotas is generally available ( GA ). Apigee X Announcement On November 13, 2026, we released an updated version of Apigee (1-18-0-apigee-",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_13_2026",
+      "summary": "Deployment dates Announcement Beginning November 9, 2026, the following features will be automatically enabled for Looker (original) and Looker (Google Cloud core) instances running Looker 26.22. Feature Looker (original) now supports Googl",
+      "src": "Looker Release Notes",
+      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_13_2026",
       "live": true
     },
     {
@@ -601,16 +611,6 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-16",
-      "cat": "general",
-      "date": "2026-11-12",
-      "title": "November 12, 2026",
-      "summary": "API Keys API Feature The API Keys remote Model Context Protocol (MCP) server is generally available (GA) . You can use the API Keys remote MCP server in your AI applications to create, inspect, restrict, and manage the lifecycle of API keys",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_12_2026",
-      "live": true
-    },
-    {
       "id": "live-sGTM Pantheon (GitHub commits)-2",
       "cat": "pantheon",
       "date": "2026-11-12",
@@ -621,7 +621,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-5",
+      "id": "live-Looker Release Notes-6",
       "cat": "looker",
       "date": "2026-11-11",
       "title": "November 11, 2026",
@@ -741,7 +741,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-6",
+      "id": "live-Looker Release Notes-7",
       "cat": "looker",
       "date": "2026-11-06",
       "title": "November 06, 2026",
@@ -778,16 +778,6 @@
       "summary": "Safari Technology Preview Release 256 is now available for download for macOS Golden Gate and macOS Tahoe.",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18602/release-notes-for-safari-technology-preview-256/",
-      "live": true
-    },
-    {
-      "id": "live-Looker Release Notes-7",
-      "cat": "looker",
-      "date": "2026-11-04",
-      "title": "November 04, 2026",
-      "summary": "Looker (Google Cloud core) only changes Announcement The latest versions in the Looker (Google Cloud core) release channels are beginning deployment as follows: Latest version in the Regular channel: Looker 26.20 The latest version in the R",
-      "src": "Looker Release Notes",
-      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_04_2026",
       "live": true
     },
     {
