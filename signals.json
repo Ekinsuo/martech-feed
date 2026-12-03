@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:45:07.706192+00:00",
+  "generated_at": "2026-12-03T15:57:11.766264+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 105,
@@ -121,6 +121,56 @@
   ],
   "signals": [
     {
+      "id": "live-Tim Hutton-1",
+      "cat": "sgtm",
+      "date": "2026-12-03",
+      "title": "Google Favourites Replaces Preferred Sources",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/google-favourites-replaces-preferred-sources-ba983195d7aa?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-03",
+      "title": "3 opportunities to close the AI value gap in marketing",
+      "summary": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech ",
+      "src": "MarTech.org",
+      "url": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-03",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "OpenAI says ChatGPT is 20% the size of Google. Rand Fishkin takes a closer look at the math and finds some rather generous accounting. The post The latest AI-powered martech news and releases appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-03",
+      "title": "5 strategic decisions to track across channels",
+      "summary": "A consistent framework for tracking audience, message, creative, funnel stage, and product benefits helps turn campaign results into actionable customer insights. The post 5 strategic decisions to track across channels appeared first on Mar",
+      "src": "MarTech.org",
+      "url": "https://martech.org/5-strategic-decisions-to-track-across-channels/",
+      "live": true
+    },
+    {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-03",
+      "title": "App Store Award winners announced",
+      "summary": "Join us in celebrating the outstanding work of these developers from around the world.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/?id=asa-winners-2026",
+      "live": true
+    },
+    {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
       "date": "2026-12-02",
@@ -141,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
@@ -151,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
@@ -161,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-02",
       "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
@@ -171,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-02",
       "title": "4 soft skills critical for SEOs in 2027",
@@ -181,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-02",
       "title": "What it really costs to reach someone else’s audience",
@@ -191,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-02",
       "title": "Your customer journey wasn’t built for AI assistants",
@@ -211,43 +261,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-01",
       "title": "Email marketing faces a reckoning with AI in 2027",
       "summary": "AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance. The post Email marketing faces a reckoning with AI in 2027 appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "Why adding marketing priorities means dropping others",
-      "summary": "Reassess marketing commitments against business goals, expected impact, and team capacity to make room for higher-priority initiatives. The post Why adding marketing priorities means dropping others appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-adding-marketing-priorities-means-dropping-others/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "How to use customer segmentation to manage price increases",
-      "summary": "Protect your margins by predicting who’ll accept a higher price, who needs a smaller increase, and who’s too valuable to lose. The post How to use customer segmentation to manage price increases appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "Dear CMO, you’ve optimized martech for IT, not growth",
-      "summary": "AI will amplify the decisions you've already made about your martech stack. That's an advantage for some companies and a liability for others. The post Dear CMO, you ve optimized martech for IT, not growth appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/",
       "live": true
     },
     {
@@ -261,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-11-30",
       "title": "BigQuery Cross-Cloud Connections",
@@ -271,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-11-27",
       "title": "How to Give Users Access to Only Certain Tables in BigQuery",
@@ -281,7 +301,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-11-26",
       "title": "Firebase Agent Skills Let Coding Agents Edit GA4 App Tracking",
@@ -321,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-24",
       "title": "Adobe’s AI Features Keep Landing",
@@ -338,16 +358,6 @@
       "summary": "Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.3.13 plugins 3.3.9 edgeauth 3.2.2 To upgrade, install edgemicro@3.3.13 from npm or pull gcr.io/apigee-microgateway/edgemicro:3.3.1",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#November_23_2026",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-23",
-      "title": "BigQuery Working Examples: AI.RANK",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/bigquery-working-examples-ai-rank-1f199867bdbb?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
@@ -431,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-11-18",
       "title": "App Store Award finalists announced",
@@ -501,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -551,7 +561,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -701,7 +711,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Announcing the Swift Student Challenge 2027",
@@ -711,7 +721,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Hello Developer: November 2026",
@@ -801,7 +811,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-04",
       "title": "Now available: Retention messages for subscriptions",
@@ -821,23 +831,13 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-11-03",
       "title": "Siri AI is now open to all developers",
       "summary": "Starting today with the iOS 27.3, iPadOS 27.3, macOS 27.3, and visionOS 27.3 betas, a new Developer Preview enables any app to work directly with Siri AI.",
       "src": "Apple Developer News",
       "url": "https://developer.apple.com/news/?id=gdk2umrf",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-03",
-      "title": "Get ready with the latest beta releases",
-      "summary": "The beta versions of iOS 27.3, iPadOS 27.3, macOS 27.3, tvOS 27.3, visionOS 27.3, and watchOS 27.3 are now available.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=6gpufove",
       "live": true
     },
     {
