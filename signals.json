@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T05:09:59.928373+00:00",
+  "generated_at": "2026-12-04T21:31:03.348189+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 107,
+  "count": 108,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -26,7 +26,7 @@
       "name": "Looker Release Notes",
       "cat": "looker",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "name": "Looker Studio Release Notes",
@@ -123,6 +123,66 @@
     {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
+      "date": "2026-12-04",
+      "title": "December 04, 2026",
+      "summary": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about upgrading, see Upgrading Apigee hybrid to v1.15.12 . For information about new installati",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_04_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-3",
+      "cat": "sgtm",
+      "date": "2026-12-04",
+      "title": "How to Connect BigQuery to Azure Blob Storage With a Cross-Cloud Connection",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/how-to-connect-bigquery-to-azure-blob-storage-with-a-cross-cloud-connection-268a249ed3b0?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-04",
+      "title": "MOps must move from context to coherence in 2027",
+      "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-04",
+      "title": "Agentic AI could bring programmatic back to its roots in 2027",
+      "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-04",
+      "title": "AI can predict customer behavior, but can your organization act on it?",
+      "summary": "Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-04",
+      "title": "Consumers want the human touch from brands more than ever",
+      "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech",
+      "src": "MarTech.org",
+      "url": "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
+      "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
       "summary": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have been removed from new Agent Platform Workbench VM and custom container images. Use ",
@@ -141,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-03",
       "title": "3 opportunities to close the AI value gap in marketing",
@@ -151,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-03",
       "title": "The latest AI-powered martech news and releases",
@@ -161,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-03",
       "title": "5 strategic decisions to track across channels",
@@ -191,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -221,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
@@ -231,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-02",
       "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
@@ -241,37 +301,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-02",
-      "title": "4 soft skills critical for SEOs in 2027",
-      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-02",
-      "title": "What it really costs to reach someone else’s audience",
-      "summary": "Influencers, PR, and native advertising can expand your reach, but access comes with trade-offs in credibility, control, and trust. The post What it really costs to reach someone else’s audience appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-02",
-      "title": "Your customer journey wasn’t built for AI assistants",
-      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -281,17 +311,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "Email marketing faces a reckoning with AI in 2027",
-      "summary": "AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance. The post Email marketing faces a reckoning with AI in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -301,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-11-30",
       "title": "BigQuery Cross-Cloud Connections",
@@ -311,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-11-27",
       "title": "How to Give Users Access to Only Certain Tables in BigQuery",
@@ -321,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-26",
       "title": "Firebase Agent Skills Let Coding Agents Edit GA4 App Tracking",
@@ -331,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -351,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -361,17 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-24",
-      "title": "Adobe’s AI Features Keep Landing",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/adobes-ai-features-keep-landing-59d7bbe63bb1?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -381,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -391,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-11-19",
       "title": "November 19, 2026",
@@ -431,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-18",
       "title": "November 18, 2026",
@@ -511,7 +521,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-17",
       "title": "November 17, 2026",
@@ -551,13 +561,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-Looker Release Notes-3",
+      "cat": "looker",
       "date": "2026-11-16",
       "title": "November 16, 2026",
-      "summary": "Agent Platform Workbench Change 20261115.00_p0 Release Change Installed latest packages from upstream dependencies. Change JupyterLab extension settings are now prepared when the image is built, so Workbench instances that use an unmodified",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_16_2026",
+      "summary": "Looker (Google Cloud core) only changes Feature Workforce Identity Federation is generally available ( GA ) for Looker (Google Cloud core) instances that use public secure, private, or hybrid connections. You can use the Google Cloud consol",
+      "src": "Looker Release Notes",
+      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_16_2026",
       "live": true
     },
     {
