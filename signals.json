@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T15:57:11.766264+00:00",
+  "generated_at": "2026-12-04T05:09:59.928373+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 105,
+  "count": 107,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -26,7 +26,7 @@
       "name": "Looker Release Notes",
       "cat": "looker",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "name": "Looker Studio Release Notes",
@@ -115,11 +115,21 @@
       "name": "sGTM — Release notes",
       "cat": "sgtm",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "scraped": true
     }
   ],
   "signals": [
+    {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-03",
+      "title": "December 03, 2026",
+      "summary": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have been removed from new Agent Platform Workbench VM and custom container images. Use ",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_03_2026",
+      "live": true
+    },
     {
       "id": "live-Tim Hutton-1",
       "cat": "sgtm",
@@ -171,7 +181,17 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "scrape-sGTM — Release notes-0",
+      "cat": "sgtm",
+      "date": "2026-12-03",
+      "title": ") Node.js version: 24.23.0 Updated base image and the…",
+      "summary": "npm packages for security updates 4.7.0 (",
+      "src": "sGTM — Release notes",
+      "url": "https://developers.google.com/tag-platform/tag-manager/server-side/release-notes",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -251,11 +271,11 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
-      "summary": "BigQuery Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Driv",
+      "summary": "Agent Platform Workbench Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Change Updated the Vertex A",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_01_2026",
       "live": true
@@ -271,11 +291,11 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
-      "summary": "Agent Platform Workbench Deprecated End of support for Python 3.10 (legacy) Agent Platform Workbench images Python 3.10 (legacy) Agent Platform Workbench images will reach end of support on December 15, 2026. After this date, the following ",
+      "summary": "Agent Platform Workbench Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a va",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#November_30_2026",
       "live": true
@@ -311,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -331,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -351,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -361,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -371,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-19",
       "title": "November 19, 2026",
@@ -411,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-11-18",
       "title": "November 18, 2026",
@@ -438,16 +458,6 @@
       "summary": "Safari Technology Preview Release 257 is now available for download for macOS Golden Gate and macOS Tahoe.",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257/",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-1",
-      "cat": "apple",
-      "date": "2026-11-18",
-      "title": "App Store Award finalists announced",
-      "summary": "Every year, the App Store Awards celebrate the very best and most impactful apps and games on the App Store, and the developers behind them.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=vb753j92",
       "live": true
     },
     {
@@ -501,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-17",
       "title": "November 17, 2026",
@@ -511,7 +521,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -531,7 +541,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-0",
+      "id": "scrape-sGTM — Release notes-1",
       "cat": "sgtm",
       "date": "2026-11-17",
       "title": ") Node.js version: 24.22.3 Updated base image version for security updates",
@@ -541,7 +551,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-16",
       "title": "November 16, 2026",
@@ -561,7 +571,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -571,13 +581,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-Looker Release Notes-4",
+      "cat": "looker",
       "date": "2026-11-15",
       "title": "November 15, 2026",
-      "summary": "Agent Platform Workbench Change 20261115-2230-rc0 Release Change 20261115-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Change JupyterLab extension",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_15_2026",
+      "summary": "Deployment dates Announcement Beginning February 1, 2027, billing will be in effect for usage of Gemini-assisted features that exceeds their instance token allocation. Gemini-assisted features are a set of agentic capabilities that include ",
+      "src": "Looker Release Notes",
+      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_15_2026",
       "live": true
     },
     {
@@ -711,7 +721,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Announcing the Swift Student Challenge 2027",
@@ -721,7 +731,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Hello Developer: November 2026",
@@ -811,7 +821,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-11-04",
       "title": "Now available: Retention messages for subscriptions",
@@ -831,7 +841,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-7",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-03",
       "title": "Siri AI is now open to all developers",
@@ -841,7 +851,17 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-1",
+      "id": "live-Apple Developer News-7",
+      "cat": "apple",
+      "date": "2026-11-03",
+      "title": "Get ready with the latest beta releases",
+      "summary": "The beta versions of iOS 27.3, iPadOS 27.3, macOS 27.3, tvOS 27.3, visionOS 27.3, and watchOS 27.3 are now available.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/?id=6gpufove",
+      "live": true
+    },
+    {
+      "id": "scrape-sGTM — Release notes-2",
       "cat": "sgtm",
       "date": "2026-10-29",
       "title": ") Node.js version: 24.22.1 Updated base image version for security updates",
@@ -931,7 +951,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-2",
+      "id": "scrape-sGTM — Release notes-3",
       "cat": "sgtm",
       "date": "2026-10-08",
       "title": ") Node.js version: 24.21.0 Updated base image version for security updates",
@@ -1031,7 +1051,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-3",
+      "id": "scrape-sGTM — Release notes-4",
       "cat": "sgtm",
       "date": "2026-07-22",
       "title": ") Node.js version: 24.18.0 Updated base image version for security updates",
