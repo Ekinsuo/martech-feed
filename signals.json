@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T21:22:41.287576+00:00",
+  "generated_at": "2026-12-07T15:11:04.509432+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 108,
+  "count": 107,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -101,7 +101,7 @@
       "name": "GTM / Tag Gateway — Release notes",
       "cat": "gtm",
       "ok": true,
-      "items": 6,
+      "items": 5,
       "scraped": true
     },
     {
@@ -121,7 +121,47 @@
   ],
   "signals": [
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-07",
+      "title": "How to audit your martech stack without breaking workflows",
+      "summary": "Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns. The post How to audit your martech stack without breaking workflows appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-07",
+      "title": "Your sales team knows buyers your marketing team doesn’t",
+      "summary": "Valuable buying signals may already be sitting in your marketing systems. What’s missing is the connection that makes them actionable. The post Your sales team knows buyers your marketing team doesn’t appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-07",
+      "title": "Ad measurement needs more speed and accuracy in 2027",
+      "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-07",
+      "title": "Why AI marketing projects fall short despite promising metrics",
+      "summary": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success. The post Why AI marketing projects fall short despite promising metrics appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -131,7 +171,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -151,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-04",
       "title": "MOps must move from context to coherence in 2027",
@@ -161,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-04",
       "title": "Agentic AI could bring programmatic back to its roots in 2027",
@@ -171,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-04",
       "title": "AI can predict customer behavior, but can your organization act on it?",
@@ -181,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-04",
       "title": "Consumers want the human touch from brands more than ever",
@@ -191,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -208,36 +248,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/google-favourites-replaces-preferred-sources-ba983195d7aa?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-03",
-      "title": "3 opportunities to close the AI value gap in marketing",
-      "summary": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech ",
-      "src": "MarTech.org",
-      "url": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-03",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "OpenAI says ChatGPT is 20% the size of Google. Rand Fishkin takes a closer look at the math and finds some rather generous accounting. The post The latest AI-powered martech news and releases appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-03",
-      "title": "5 strategic decisions to track across channels",
-      "summary": "A consistent framework for tracking audience, message, creative, funnel stage, and product benefits helps turn campaign results into actionable customer insights. The post 5 strategic decisions to track across channels appeared first on Mar",
-      "src": "MarTech.org",
-      "url": "https://martech.org/5-strategic-decisions-to-track-across-channels/",
       "live": true
     },
     {
@@ -261,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -301,17 +311,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-02",
-      "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
-      "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -321,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -361,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -381,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -391,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -401,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -411,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-19",
       "title": "November 19, 2026",
@@ -451,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
+      "id": "live-Google Cloud — All release notes-15",
       "cat": "general",
       "date": "2026-11-18",
       "title": "November 18, 2026",
@@ -1068,16 +1068,6 @@
       "summary": "4.3.0 (",
       "src": "sGTM — Release notes",
       "url": "https://developers.google.com/tag-platform/tag-manager/server-side/release-notes",
-      "live": true
-    },
-    {
-      "id": "scrape-GTM / Tag Gateway — Release notes-5",
-      "cat": "gtm",
-      "date": "2026-07-09",
-      "title": "Updates to container behavior for unsupported installation paths This…",
-      "summary": "release fixes how Google Tag Manager handles containers loaded using unsupported paths such as /gtag/js or /gtag/destination Previously, these containers degraded to a restricted state where only Google-provided tags and variables were perm",
-      "src": "GTM / Tag Gateway — Release notes",
-      "url": "https://support.google.com/tagmanager/answer/4620708?hl=en",
       "live": true
     },
     {
