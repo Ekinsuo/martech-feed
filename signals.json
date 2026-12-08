@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T03:03:09.022085+00:00",
+  "generated_at": "2026-12-08T15:27:32.214275+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 107,
+  "count": 108,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -101,7 +101,7 @@
       "name": "GTM / Tag Gateway — Release notes",
       "cat": "gtm",
       "ok": true,
-      "items": 5,
+      "items": 6,
       "scraped": true
     },
     {
@@ -120,6 +120,66 @@
     }
   ],
   "signals": [
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "AI search ad revenue to hit $22.9 billion in 2027",
+      "summary": "Rapid growth, but questions about revenue classification, placement transparency, and advertiser returns complicate the forecast. The post AI search ad revenue to hit $22.9 billion in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "AI agents will make CX tougher in 2027",
+      "summary": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "How to do real-time personalization right",
+      "summary": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-do-real-time-personalization-right/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "Why acquisition-only marketing leaves revenue on the table",
+      "summary": "Customer loyalty and employee advocacy are two overlooked B2B growth levers. Here's how to build both into your marketing strategy. The post Why acquisition-only marketing leaves revenue on the table appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-4",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
+      "summary": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on Mar",
+      "src": "MarTech.org",
+      "url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
+      "live": true
+    },
+    {
+      "id": "scrape-GTM / Tag Gateway — Release notes-0",
+      "cat": "gtm",
+      "date": "2026-12-08",
+      "title": "Geographic variables for web containers This release introduces built-in…",
+      "summary": "geographic variables and a new Geographic Match variable for Google Tag Manager web containers to help you control tag and trigger behavior based on a visitor's location Visitor Country and Visitor Region (Built-in variables) : Available un",
+      "src": "GTM / Tag Gateway — Release notes",
+      "url": "https://support.google.com/tagmanager/answer/4620708?hl=en",
+      "live": true
+    },
     {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
@@ -141,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-07",
       "title": "How to audit your martech stack without breaking workflows",
@@ -151,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-07",
       "title": "Your sales team knows buyers your marketing team doesn’t",
@@ -161,23 +221,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-07",
       "title": "Ad measurement needs more speed and accuracy in 2027",
       "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-3",
-      "cat": "general",
-      "date": "2026-12-07",
-      "title": "Why AI marketing projects fall short despite promising metrics",
-      "summary": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success. The post Why AI marketing projects fall short despite promising metrics appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/",
       "live": true
     },
     {
@@ -208,46 +258,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/how-to-connect-bigquery-to-azure-blob-storage-with-a-cross-cloud-connection-268a249ed3b0?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-04",
-      "title": "MOps must move from context to coherence in 2027",
-      "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-04",
-      "title": "Agentic AI could bring programmatic back to its roots in 2027",
-      "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-04",
-      "title": "AI can predict customer behavior, but can your organization act on it?",
-      "summary": "Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-04",
-      "title": "Consumers want the human touch from brands more than ever",
-      "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech",
-      "src": "MarTech.org",
-      "url": "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/",
       "live": true
     },
     {
@@ -541,7 +551,7 @@
       "live": true
     },
     {
-      "id": "scrape-GTM / Tag Gateway — Release notes-0",
+      "id": "scrape-GTM / Tag Gateway — Release notes-1",
       "cat": "gtm",
       "date": "2026-11-17",
       "title": "Google tag and Google Tag Manager unification We’re bringing…",
@@ -761,7 +771,7 @@
       "live": true
     },
     {
-      "id": "scrape-GTM / Tag Gateway — Release notes-1",
+      "id": "scrape-GTM / Tag Gateway — Release notes-2",
       "cat": "gtm",
       "date": "2026-11-09",
       "title": "Back/forward cache support for page view on history change…",
@@ -941,7 +951,7 @@
       "live": true
     },
     {
-      "id": "scrape-GTM / Tag Gateway — Release notes-2",
+      "id": "scrape-GTM / Tag Gateway — Release notes-3",
       "cat": "gtm",
       "date": "2026-10-12",
       "title": "Optimizing Google Tag Manager containers This release introduces a…",
@@ -951,7 +961,7 @@
       "live": true
     },
     {
-      "id": "scrape-GTM / Tag Gateway — Release notes-3",
+      "id": "scrape-GTM / Tag Gateway — Release notes-4",
       "cat": "gtm",
       "date": "2026-10-08",
       "title": "Standardizing gtag('config') command behavior for Google Tag Manager Google…",
@@ -1011,7 +1021,7 @@
       "live": true
     },
     {
-      "id": "scrape-GTM / Tag Gateway — Release notes-4",
+      "id": "scrape-GTM / Tag Gateway — Release notes-5",
       "cat": "gtm",
       "date": "2026-09-17",
       "title": "Suggested version summary This release updates the Tag Manager…",
