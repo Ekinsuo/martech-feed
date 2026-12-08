@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:11:04.509432+00:00",
+  "generated_at": "2026-12-08T03:03:09.022085+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 107,
@@ -121,6 +121,26 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-07",
+      "title": "December 07, 2026",
+      "summary": "Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA) . You can protect skill payloads at rest in the us and eu locations with a Cloud KMS key that you manage, an",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-07",
+      "title": "Google Tags UK AI Search Clicks With googsrc",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/google-tags-uk-ai-search-clicks-with-googsrc-15cd16afda2e?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
       "id": "live-MarTech.org-0",
       "cat": "general",
       "date": "2026-12-07",
@@ -181,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-04",
       "title": "How to Connect BigQuery to Azure Blob Storage With a Cross-Cloud Connection",
@@ -241,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": "Google Favourites Replaces Preferred Sources",
@@ -281,7 +301,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-0",
+      "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
@@ -291,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
@@ -301,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
@@ -331,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-11-30",
       "title": "BigQuery Cross-Cloud Connections",
@@ -341,23 +361,13 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-27",
       "title": "How to Give Users Access to Only Certain Tables in BigQuery",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/how-to-give-users-access-to-only-certain-tables-in-bigquery-64bc251e87d2?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-26",
-      "title": "Firebase Agent Skills Let Coding Agents Edit GA4 App Tracking",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/firebase-agent-skills-let-coding-agents-edit-ga4-app-tracking-99ae40941fb3?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
@@ -448,16 +458,6 @@
       "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: No",
       "src": "EDPB — GDPR news",
       "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-15",
-      "cat": "general",
-      "date": "2026-11-18",
-      "title": "November 18, 2026",
-      "summary": "API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now reference Google API backends on different hosts, for example the global aiplatform.googleapis.com endpoint and a regional endpoin",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_18_2026",
       "live": true
     },
     {
