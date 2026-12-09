@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:11:37.123797+00:00",
+  "generated_at": "2026-12-09T17:53:02.415858+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 109,
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "BigQuery ML Revision History",
@@ -26,7 +26,7 @@
       "name": "Looker Release Notes",
       "cat": "looker",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "name": "Looker Studio Release Notes",
@@ -123,6 +123,56 @@
     {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
+      "date": "2026-12-09",
+      "title": "December 09, 2026",
+      "summary": "BigQuery Feature You can pass BYTES values to the BIT_AND , BIT_OR , and BIT_XOR bitwise aggregate functions. This feature is generally available (GA). Gemini Enterprise Feature Gemini: Gemini Team Standard and Premium plans The Gemini Team",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_09_2026",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-09",
+      "title": "How AI is changing brand strategy",
+      "summary": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-ai-is-changing-brand-strategy/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-09",
+      "title": "IAB releases framework for measuring gaming ad outcomes",
+      "summary": "The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first o",
+      "src": "MarTech.org",
+      "url": "https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-09",
+      "title": "How agentic AI enables self-healing websites",
+      "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-09",
+      "title": "Your AI time savings need an experiment of their own",
+      "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
+      "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
       "summary": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project. Private Service Connect le",
@@ -141,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-08",
       "title": "AI search ad revenue to hit $22.9 billion in 2027",
@@ -151,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-08",
       "title": "AI agents will make CX tougher in 2027",
@@ -161,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-08",
       "title": "How to do real-time personalization right",
@@ -171,23 +221,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-08",
       "title": "Why acquisition-only marketing leaves revenue on the table",
       "summary": "Customer loyalty and employee advocacy are two overlooked B2B growth levers. Here's how to build both into your marketing strategy. The post Why acquisition-only marketing leaves revenue on the table appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-08",
-      "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
-      "summary": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on Mar",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
       "live": true
     },
     {
@@ -211,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -231,47 +271,27 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
+      "id": "scrape-GA4 — What's new-21",
+      "cat": "ga4",
       "date": "2026-12-07",
-      "title": "How to audit your martech stack without breaking workflows",
-      "summary": "Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns. The post How to audit your martech stack without breaking workflows appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/",
+      "title": "New data ingestion classification We've introduced a new traffic…",
+      "summary": "channel classification called unassigned imported to help you better organize your ingested non-tag/SDK imported event data If you import customer key events offline that cannot be associated with an active online user session, Google Analy",
+      "src": "GA4 — What's new",
+      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
       "live": true
     },
     {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-07",
-      "title": "Your sales team knows buyers your marketing team doesn’t",
-      "summary": "Valuable buying signals may already be sitting in your marketing systems. What’s missing is the connection that makes them actionable. The post Your sales team knows buyers your marketing team doesn’t appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-07",
-      "title": "Ad measurement needs more speed and accuracy in 2027",
-      "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
-      "summary": "Google SecOps Feature Log Types and Parsers in Content Hub You can now browse, search, and inspect supported log types and parsers (default, custom, and parser extensions) from the Log Types and Parsers page in Content Hub . Filter log type",
+      "summary": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and parsers (default, custom, and parser extensions) from the Log Types and Parsers pa",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_06_2026",
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -291,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -331,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -371,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -381,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -401,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -421,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -431,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -441,23 +461,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-Looker Release Notes-2",
+      "cat": "looker",
       "date": "2026-11-20",
       "title": "November 20, 2026",
-      "summary": "Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid software, v1.17.5. For information about upgrading, see Upgrading Apigee hybrid to v1.17.5 . For information about new installations",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_20_2026",
-      "live": true
-    },
-    {
-      "id": "live-BigQuery Release Notes-7",
-      "cat": "bigquery",
-      "date": "2026-11-19",
-      "title": "November 19, 2026",
-      "summary": "Feature You can now enable agent observability with the Data Engineering Agent to monitor the agent's token consumption, request volume, and model latency in Cloud Monitoring and inspect execution traces and tool calls in Cloud Trace. This ",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026",
+      "summary": "Looker (Google Cloud core) and Looker (original) changes Feature Compact numbers and basic value formatting are generally available ( GA ) in the default Explore interface for instances that use Looker 26.20 and later. You can abbreviate la",
+      "src": "Looker Release Notes",
+      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_20_2026",
       "live": true
     },
     {
@@ -551,7 +561,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-20",
+      "id": "scrape-GA4 — What's new-22",
       "cat": "ga4",
       "date": "2026-11-18",
       "title": "Conversion suggestions in Google Analytics We've introduced conversion…",
@@ -721,7 +731,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-21",
+      "id": "scrape-GA4 — What's new-23",
       "cat": "ga4",
       "date": "2026-11-11",
       "title": "New diagnostic in Google Analytics for user-provided data issues…",
@@ -821,7 +831,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-22",
+      "id": "scrape-GA4 — What's new-24",
       "cat": "ga4",
       "date": "2026-11-06",
       "title": "Data Manager in Google Analytics (beta) We’ve launched Data…",
@@ -991,7 +1001,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-23",
+      "id": "scrape-GA4 — What's new-25",
       "cat": "ga4",
       "date": "2026-10-05",
       "title": "User Groups Admin API Google Analytics now supports a…",
@@ -1001,7 +1011,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-24",
+      "id": "scrape-GA4 — What's new-26",
       "cat": "ga4",
       "date": "2026-09-29",
       "title": "Improved app conversion management and reporting capabilities for Google…",
@@ -1011,7 +1021,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-25",
+      "id": "scrape-GA4 — What's new-27",
       "cat": "ga4",
       "date": "2026-09-21",
       "title": "Hostname filters Google Analytics now supports Include data filters…",
@@ -1041,7 +1051,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-26",
+      "id": "scrape-GA4 — What's new-28",
       "cat": "ga4",
       "date": "2026-09-09",
       "title": "Dashboards Dashboards are now available in Google Analytics",
@@ -1068,16 +1078,6 @@
       "summary": "Thanks to Giovani Ortolani Barbosa for reminding me about this possibility within Google Tag Manager and thus inspiring this blog post. If you&rsquo;re running server-side Google Tag Manager (SGTM), you&rsquo;re probably sending your Google",
       "src": "Simo Ahava",
       "url": "https://www.simoahava.com/gtmtips/split-ga-events-between-client-side-server-side-dispatch/",
-      "live": true
-    },
-    {
-      "id": "scrape-GA4 — What's new-27",
-      "cat": "ga4",
-      "date": "2026-08-11",
-      "title": "Updated conversion window configuration Google Analytics conversions now…",
-      "summary": "custom integer lookback windows for click-through conversions (CTC) and engaged-view conversions (EVC) This update allows Google Analytics to align conversion attribution lookback windows more closely to your unique business cycles. This up",
-      "src": "GA4 — What's new",
-      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
       "live": true
     },
     {
