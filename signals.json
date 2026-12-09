@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T15:27:32.214275+00:00",
+  "generated_at": "2026-12-09T00:11:37.123797+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 108,
+  "count": 109,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "name": "BigQuery ML Revision History",
@@ -121,6 +121,26 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-08",
+      "title": "December 08, 2026",
+      "summary": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project. Private Service Connect le",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_08_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-08",
+      "title": "Geographic Variables Come to GTM Web Containers",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/geographic-variables-come-to-gtm-web-containers-3f859024f813?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
       "id": "live-MarTech.org-0",
       "cat": "general",
       "date": "2026-12-08",
@@ -171,6 +191,16 @@
       "live": true
     },
     {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-08",
+      "title": "Hello Developer: December 2026",
+      "summary": "In this edition: Watch a new agentic coding video series, meet this year's App Store Award winners, catch up on Touch on Mac Group Labs, and more.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/?id=z7a901rb",
+      "live": true
+    },
+    {
       "id": "scrape-GTM / Tag Gateway — Release notes-0",
       "cat": "gtm",
       "date": "2026-12-08",
@@ -181,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -191,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-0",
+      "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-07",
       "title": "Google Tags UK AI Search Clicks With googsrc",
@@ -231,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -241,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -251,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-04",
       "title": "How to Connect BigQuery to Azure Blob Storage With a Cross-Cloud Connection",
@@ -261,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -271,7 +301,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": "Google Favourites Replaces Preferred Sources",
@@ -281,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-03",
       "title": "App Store Award winners announced",
@@ -301,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -311,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
@@ -321,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
@@ -331,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
@@ -341,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -351,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -361,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-11-30",
       "title": "BigQuery Cross-Cloud Connections",
@@ -371,17 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-27",
-      "title": "How to Give Users Access to Only Certain Tables in BigQuery",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/how-to-give-users-access-to-only-certain-tables-in-bigquery-64bc251e87d2?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -401,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -411,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -421,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -431,13 +451,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-BigQuery Release Notes-7",
+      "cat": "bigquery",
       "date": "2026-11-19",
       "title": "November 19, 2026",
-      "summary": "Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, including Identity-Aware Proxy (IAP) policy hints for tool enablement and human-in-the-loop (HITL) controls, as well as provider metad",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_19_2026",
+      "summary": "Feature You can now enable agent observability with the Data Engineering Agent to monitor the agent's token consumption, request volume, and model latency in Cloud Monitoring and inspect execution traces and tool calls in Cloud Trace. This ",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026",
       "live": true
     },
     {
@@ -534,14 +554,14 @@
       "id": "scrape-GA4 — What's new-20",
       "cat": "ga4",
       "date": "2026-11-18",
-      "title": "Google Analytics for Firebase (GA4F) SDK agent skills App…",
-      "summary": "developers leveraging the GA4F SDK can now use Firebase agent skills to empower your coding agents to make changes to your behavioral and conversion tracking for your iOS and Android apps Initial integration and screen view logging are supp",
+      "title": "Conversion suggestions in Google Analytics We've introduced conversion…",
+      "summary": "to make it easier to set up conversion measurement If your property has active key events but no conversions, we now provide recommendations to create them. You'll see these suggestions on your Home page, in reports in the Advertising secti",
       "src": "GA4 — What's new",
       "url": "https://support.google.com/analytics/answer/9164320?hl=en",
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -591,7 +611,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -741,7 +761,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Announcing the Swift Student Challenge 2027",
@@ -751,7 +771,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Hello Developer: November 2026",
@@ -841,7 +861,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-04",
       "title": "Now available: Retention messages for subscriptions",
@@ -861,23 +881,13 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-11-03",
       "title": "Siri AI is now open to all developers",
       "summary": "Starting today with the iOS 27.3, iPadOS 27.3, macOS 27.3, and visionOS 27.3 betas, a new Developer Preview enables any app to work directly with Siri AI.",
       "src": "Apple Developer News",
       "url": "https://developer.apple.com/news/?id=gdk2umrf",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-03",
-      "title": "Get ready with the latest beta releases",
-      "summary": "The beta versions of iOS 27.3, iPadOS 27.3, macOS 27.3, tvOS 27.3, visionOS 27.3, and watchOS 27.3 are now available.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=6gpufove",
       "live": true
     },
     {
