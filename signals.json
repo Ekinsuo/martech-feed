@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T04:19:47.347838+00:00",
+  "generated_at": "2026-12-10T19:36:48.102489+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 110,
+  "count": 111,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "name": "BigQuery ML Revision History",
@@ -123,6 +123,66 @@
     {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
+      "date": "2026-12-10",
+      "title": "December 10, 2026",
+      "summary": "Apigee Edge for Public Cloud Announcement On December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for Public Cloud. Fixed Bug ID Component Description 514281276 Edge UI Fixed an issue in Analytics Custom Reports where p",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_10_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-10",
+      "title": "GA4 Adds an Unassigned Imported Channel for Offline Events",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/ga4-adds-an-unassigned-imported-channel-for-offline-events-015c9d7d8e21?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-10",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves, according to two new surveys. The post The latest AI-powered martech news and releases appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-10",
+      "title": "How to bring discipline to vibe coding",
+      "summary": "These eight phases of the software development lifecycle bring structure to vibe coding, clarify team responsibilities, and reduce risk. The post How to bring discipline to vibe coding appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-bring-discipline-to-vibe-coding/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-10",
+      "title": "The ad industry is selling incrementality short",
+      "summary": "Better measurement can still lead to bad marketing decisions. Here’s how a narrow focus on incremental sales can undermine long-term growth. The post The ad industry is selling incrementality short appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-ad-industry-is-selling-incrementality-short/",
+      "live": true
+    },
+    {
+      "id": "scrape-GA4 — What's new-22",
+      "cat": "ga4",
+      "date": "2026-12-10",
+      "title": "Google Search Generative AI metrics in Google Analytics You…",
+      "summary": "can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics A new Generative AI pages report shows impressions, clicks, and click-through rate (CTR) for each of y",
+      "src": "GA4 — What's new",
+      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
+      "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
       "summary": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about upgrading, see Upgrading Apigee hybrid to v1.16.16 . For information about new installati",
@@ -131,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-09",
       "title": "How AI is changing brand strategy",
@@ -141,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-09",
       "title": "IAB releases framework for measuring gaming ad outcomes",
@@ -151,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-09",
       "title": "How agentic AI enables self-healing websites",
@@ -161,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-09",
       "title": "Your AI time savings need an experiment of their own",
@@ -181,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -191,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-0",
+      "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-08",
       "title": "Geographic Variables Come to GTM Web Containers",
@@ -201,43 +261,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-08",
       "title": "AI search ad revenue to hit $22.9 billion in 2027",
       "summary": "Rapid growth, but questions about revenue classification, placement transparency, and advertiser returns complicate the forecast. The post AI search ad revenue to hit $22.9 billion in 2027 appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-08",
-      "title": "AI agents will make CX tougher in 2027",
-      "summary": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-08",
-      "title": "How to do real-time personalization right",
-      "summary": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-to-do-real-time-personalization-right/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-08",
-      "title": "Why acquisition-only marketing leaves revenue on the table",
-      "summary": "Customer loyalty and employee advocacy are two overlooked B2B growth levers. Here's how to build both into your marketing strategy. The post Why acquisition-only marketing leaves revenue on the table appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/",
       "live": true
     },
     {
@@ -261,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -271,7 +301,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-07",
       "title": "Google Tags UK AI Search Clicks With googsrc",
@@ -281,7 +311,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-21",
+      "id": "scrape-GA4 — What's new-23",
       "cat": "ga4",
       "date": "2026-12-07",
       "title": "New data ingestion classification We've introduced a new traffic…",
@@ -291,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -301,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -311,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-04",
       "title": "How to Connect BigQuery to Azure Blob Storage With a Cross-Cloud Connection",
@@ -321,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -331,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": "Google Favourites Replaces Preferred Sources",
@@ -361,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -371,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
@@ -381,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
@@ -391,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
@@ -401,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -411,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -421,17 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-11-30",
-      "title": "BigQuery Cross-Cloud Connections",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/bigquery-cross-cloud-connections-693ee4e10dd1?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -451,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-24",
       "title": "November 24, 2026",
@@ -461,13 +481,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-BigQuery Release Notes-7",
+      "cat": "bigquery",
       "date": "2026-11-23",
       "title": "November 23, 2026",
-      "summary": "Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.3.13 plugins 3.3.9 edgeauth 3.2.2 To upgrade, install edgemicro@3.3.13 from npm or pull gcr.io/apigee-microgateway/edgemicro:3.3.1",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_23_2026",
+      "summary": "Feature Version 1.1 of the TabFM model is now available as the default model for the AI.PREDICT and AI.EVALUATE functions. Version 1.1 expands input limits to 80,000 sampled training rows (up from 10,000) and 128 feature columns (up from 50",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026",
       "live": true
     },
     {
@@ -571,7 +591,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-22",
+      "id": "scrape-GA4 — What's new-24",
       "cat": "ga4",
       "date": "2026-11-18",
       "title": "Conversion suggestions in Google Analytics We've introduced conversion…",
@@ -741,7 +761,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-23",
+      "id": "scrape-GA4 — What's new-25",
       "cat": "ga4",
       "date": "2026-11-11",
       "title": "New diagnostic in Google Analytics for user-provided data issues…",
@@ -841,7 +861,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-24",
+      "id": "scrape-GA4 — What's new-26",
       "cat": "ga4",
       "date": "2026-11-06",
       "title": "Data Manager in Google Analytics (beta) We’ve launched Data…",
@@ -1011,7 +1031,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-25",
+      "id": "scrape-GA4 — What's new-27",
       "cat": "ga4",
       "date": "2026-10-05",
       "title": "User Groups Admin API Google Analytics now supports a…",
@@ -1021,7 +1041,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-26",
+      "id": "scrape-GA4 — What's new-28",
       "cat": "ga4",
       "date": "2026-09-29",
       "title": "Improved app conversion management and reporting capabilities for Google…",
@@ -1031,7 +1051,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-27",
+      "id": "scrape-GA4 — What's new-29",
       "cat": "ga4",
       "date": "2026-09-21",
       "title": "Hostname filters Google Analytics now supports Include data filters…",
@@ -1058,16 +1078,6 @@
       "summary": "submit page with an AI-suggested version summary The AI summarizes the changes in the workspace and automatically proposes a Version Name and Version Description",
       "src": "GTM / Tag Gateway — Release notes",
       "url": "https://support.google.com/tagmanager/answer/4620708?hl=en",
-      "live": true
-    },
-    {
-      "id": "scrape-GA4 — What's new-28",
-      "cat": "ga4",
-      "date": "2026-09-09",
-      "title": "Dashboards Dashboards are now available in Google Analytics",
-      "summary": "Dashboards are a highly flexible way to help businesses view their KPIs on a single report. This launch features enhanced UI capabilities, such as intuitive data visualization creation, drag-and-drop functionality, and new report visualizat",
-      "src": "GA4 — What's new",
-      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
       "live": true
     },
     {
