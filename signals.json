@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T17:53:02.415858+00:00",
+  "generated_at": "2026-12-10T04:19:47.347838+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 109,
+  "count": 110,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -115,7 +115,7 @@
       "name": "sGTM — Release notes",
       "cat": "sgtm",
       "ok": true,
-      "items": 5,
+      "items": 6,
       "scraped": true
     }
   ],
@@ -125,7 +125,7 @@
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
-      "summary": "BigQuery Feature You can pass BYTES values to the BIT_AND , BIT_OR , and BIT_XOR bitwise aggregate functions. This feature is generally available (GA). Gemini Enterprise Feature Gemini: Gemini Team Standard and Premium plans The Gemini Team",
+      "summary": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about upgrading, see Upgrading Apigee hybrid to v1.16.16 . For information about new installati",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_09_2026",
       "live": true
@@ -168,6 +168,16 @@
       "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/",
+      "live": true
+    },
+    {
+      "id": "scrape-sGTM — Release notes-0",
+      "cat": "sgtm",
+      "date": "2026-12-09",
+      "title": ") Node.js version: 24.23.0 Updated base image version for security updates",
+      "summary": "4.8.0 (",
+      "src": "sGTM — Release notes",
+      "url": "https://developers.google.com/tag-platform/tag-manager/server-side/release-notes",
       "live": true
     },
     {
@@ -341,7 +351,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-0",
+      "id": "scrape-sGTM — Release notes-1",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": ") Node.js version: 24.23.0 Updated base image and the…",
@@ -591,7 +601,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-1",
+      "id": "scrape-sGTM — Release notes-2",
       "cat": "sgtm",
       "date": "2026-11-17",
       "title": ") Node.js version: 24.22.3 Updated base image version for security updates",
@@ -901,7 +911,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-2",
+      "id": "scrape-sGTM — Release notes-3",
       "cat": "sgtm",
       "date": "2026-10-29",
       "title": ") Node.js version: 24.22.1 Updated base image version for security updates",
@@ -991,7 +1001,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-3",
+      "id": "scrape-sGTM — Release notes-4",
       "cat": "sgtm",
       "date": "2026-10-08",
       "title": ") Node.js version: 24.21.0 Updated base image version for security updates",
@@ -1081,7 +1091,7 @@
       "live": true
     },
     {
-      "id": "scrape-sGTM — Release notes-4",
+      "id": "scrape-sGTM — Release notes-5",
       "cat": "sgtm",
       "date": "2026-07-22",
       "title": ") Node.js version: 24.18.0 Updated base image version for security updates",
