@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T06:40:25.761180+00:00",
+  "generated_at": "2026-12-11T20:47:24.600030+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 111,
+  "count": 112,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "name": "BigQuery ML Revision History",
@@ -123,6 +123,46 @@
     {
       "id": "live-Google Cloud — All release notes-0",
       "cat": "general",
+      "date": "2026-12-11",
+      "title": "December 11, 2026",
+      "summary": "Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud will take ",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_11_2026",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-11",
+      "title": "Your job descriptions are an untapped marketing channel",
+      "summary": "Align marketing and HR to strengthen your brand and reach prospective employees and customers. The post Your job descriptions are an untapped marketing channel appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-11",
+      "title": "Marketers are cutting other investments to pay for AI",
+      "summary": "60% of marketers plan to shift existing budgets to fund AI in 2027, but many lack the financial measures to determine whether that will pay off. The post Marketers are cutting other investments to pay for AI appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-11",
+      "title": "Where your marketing team’s AI time savings go",
+      "summary": "AI frees up hours for marketing teams. Without a clear plan for that time, productivity gains may never reach the bottom line. The post Where your marketing team s AI time savings go appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/where-your-marketing-teams-ai-time-savings-go/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
+      "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
       "summary": "AlloyDB for PostgreSQL Feature You can estimate the peak memory required to build a Scalable Nearest Neighbors (ScaNN) index in AlloyDB for PostgreSQL by running the google_vector.estimate_scann_min_build_mem() user-defined function (UDF). ",
@@ -141,7 +181,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-10",
       "title": "The latest AI-powered martech news and releases",
@@ -151,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-10",
       "title": "How to bring discipline to vibe coding",
@@ -161,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-10",
       "title": "The ad industry is selling incrementality short",
@@ -191,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -201,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-09",
       "title": "How AI is changing brand strategy",
@@ -211,33 +251,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-09",
       "title": "IAB releases framework for measuring gaming ad outcomes",
       "summary": "The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first o",
       "src": "MarTech.org",
       "url": "https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-09",
-      "title": "How agentic AI enables self-healing websites",
-      "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-09",
-      "title": "Your AI time savings need an experiment of their own",
-      "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/",
       "live": true
     },
     {
@@ -251,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -268,16 +288,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/geographic-variables-come-to-gtm-web-containers-3f859024f813?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-08",
-      "title": "AI search ad revenue to hit $22.9 billion in 2027",
-      "summary": "Rapid growth, but questions about revenue classification, placement transparency, and advertiser returns complicate the forecast. The post AI search ad revenue to hit $22.9 billion in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/",
       "live": true
     },
     {
@@ -301,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -331,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -341,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -361,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -401,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -441,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -451,7 +461,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -461,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-11-25",
       "title": "November 25, 2026",
@@ -481,13 +491,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
-      "cat": "general",
+      "id": "live-BigQuery Release Notes-7",
+      "cat": "bigquery",
       "date": "2026-11-24",
       "title": "November 24, 2026",
-      "summary": "Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid software, v1.15.11. For information about upgrading, see Upgrading Apigee hybrid to v1.15.11 . For information about new installat",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_24_2026",
+      "summary": "Feature The following table-valued functions are now generally available (GA) in the query editor and as part of conversational analytics to help you analyze your data: ML.TREND : identify the directional trajectory of your data. ML.SEASONA",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026",
       "live": true
     },
     {
