@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:36:48.102489+00:00",
+  "generated_at": "2026-12-11T06:40:25.761180+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 111,
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "BigQuery ML Revision History",
@@ -26,7 +26,7 @@
       "name": "Looker Release Notes",
       "cat": "looker",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "name": "Looker Studio Release Notes",
@@ -125,7 +125,7 @@
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
-      "summary": "Apigee Edge for Public Cloud Announcement On December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for Public Cloud. Fixed Bug ID Component Description 514281276 Edge UI Fixed an issue in Analytics Custom Reports where p",
+      "summary": "AlloyDB for PostgreSQL Feature You can estimate the peak memory required to build a Scalable Nearest Neighbors (ScaNN) index in AlloyDB for PostgreSQL by running the google_vector.estimate_scann_min_build_mem() user-defined function (UDF). ",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_10_2026",
       "live": true
@@ -168,6 +168,16 @@
       "summary": "Better measurement can still lead to bad marketing decisions. Here’s how a narrow focus on incremental sales can undermine long-term growth. The post The ad industry is selling incrementality short appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/the-ad-industry-is-selling-incrementality-short/",
+      "live": true
+    },
+    {
+      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "cat": "privacy",
+      "date": "2026-12-10",
+      "title": "Release Notes for Safari Technology Preview 258",
+      "summary": "Safari Technology Preview Release 258 is now available for download for macOS Golden Gate and macOS Tahoe.",
+      "src": "WebKit Blog (ITP / Safari)",
+      "url": "https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/",
       "live": true
     },
     {
@@ -481,13 +491,13 @@
       "live": true
     },
     {
-      "id": "live-BigQuery Release Notes-7",
-      "cat": "bigquery",
+      "id": "live-Looker Release Notes-1",
+      "cat": "looker",
       "date": "2026-11-23",
       "title": "November 23, 2026",
-      "summary": "Feature Version 1.1 of the TabFM model is now available as the default model for the AI.PREDICT and AI.EVALUATE functions. Version 1.1 expands input limits to 80,000 sampled training rows (up from 10,000) and 128 feature columns (up from 50",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026",
+      "summary": "Deployment dates Announcement You can now compare Conversational Analytics capabilities across multiple platforms to determine the ideal offering for your use case. This guide compares functional, administrative, and security capabilities a",
+      "src": "Looker Release Notes",
+      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_23_2026",
       "live": true
     },
     {
@@ -531,7 +541,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "id": "live-WebKit Blog (ITP / Safari)-1",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Global Privacy Control (GPC) WebKit API",
@@ -541,7 +551,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-1",
+      "id": "live-WebKit Blog (ITP / Safari)-2",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Release Notes for Safari Technology Preview 257",
@@ -641,7 +651,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-2",
+      "id": "live-WebKit Blog (ITP / Safari)-3",
       "cat": "privacy",
       "date": "2026-11-16",
       "title": "Introducing spatial CSS: A developer preview",
@@ -701,7 +711,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-3",
+      "id": "live-WebKit Blog (ITP / Safari)-4",
       "cat": "privacy",
       "date": "2026-11-13",
       "title": "Safari on Apple HomeView",
@@ -871,7 +881,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-4",
+      "id": "live-WebKit Blog (ITP / Safari)-5",
       "cat": "privacy",
       "date": "2026-11-05",
       "title": "Release Notes for Safari Technology Preview 256",
@@ -911,7 +921,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-5",
+      "id": "live-WebKit Blog (ITP / Safari)-6",
       "cat": "privacy",
       "date": "2026-11-03",
       "title": "Introducing Adaptive Dark Mode",
@@ -941,23 +951,13 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-6",
+      "id": "live-WebKit Blog (ITP / Safari)-7",
       "cat": "privacy",
       "date": "2026-10-26",
       "title": "WebKit Features for Safari 27.2",
       "summary": "Safari 27.2 is here, refining Customizable Select, renaming a Grid Lanes property, and delivering 20 bug fixes across accessibility, media, CSS, and more.",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
-      "live": true
-    },
-    {
-      "id": "live-WebKit Blog (ITP / Safari)-7",
-      "cat": "privacy",
-      "date": "2026-10-23",
-      "title": "WebKit Features for Safari 27.1",
-      "summary": "Today iPhone Duo arrives, and with it, Safari 27.1.",
-      "src": "WebKit Blog (ITP / Safari)",
-      "url": "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
       "live": true
     },
     {
