@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:47:24.600030+00:00",
+  "generated_at": "2026-12-12T06:37:09.836952+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 112,
@@ -161,6 +161,16 @@
       "live": true
     },
     {
+      "id": "scrape-GA4 — What's new-23",
+      "cat": "ga4",
+      "date": "2026-12-11",
+      "title": "Multi-source event deduplication Support for multi-source event deduplication…",
+      "summary": "transaction IDs is now available in Google Analytics When you upload purchase events using data import or server-to-server solutions, unique transaction IDs reconcile that data with events collected from your website tags or SDKs. Reconcili",
+      "src": "GA4 — What's new",
+      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+      "live": true
+    },
+    {
       "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-10",
@@ -221,7 +231,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-22",
+      "id": "scrape-GA4 — What's new-24",
       "cat": "ga4",
       "date": "2026-12-10",
       "title": "Google Search Generative AI metrics in Google Analytics You…",
@@ -331,7 +341,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-23",
+      "id": "scrape-GA4 — What's new-25",
       "cat": "ga4",
       "date": "2026-12-07",
       "title": "New data ingestion classification We've introduced a new traffic…",
@@ -611,7 +621,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-24",
+      "id": "scrape-GA4 — What's new-26",
       "cat": "ga4",
       "date": "2026-11-18",
       "title": "Conversion suggestions in Google Analytics We've introduced conversion…",
@@ -781,7 +791,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-25",
+      "id": "scrape-GA4 — What's new-27",
       "cat": "ga4",
       "date": "2026-11-11",
       "title": "New diagnostic in Google Analytics for user-provided data issues…",
@@ -881,7 +891,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-26",
+      "id": "scrape-GA4 — What's new-28",
       "cat": "ga4",
       "date": "2026-11-06",
       "title": "Data Manager in Google Analytics (beta) We’ve launched Data…",
@@ -1041,7 +1051,7 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-27",
+      "id": "scrape-GA4 — What's new-29",
       "cat": "ga4",
       "date": "2026-10-05",
       "title": "User Groups Admin API Google Analytics now supports a…",
@@ -1051,21 +1061,11 @@
       "live": true
     },
     {
-      "id": "scrape-GA4 — What's new-28",
+      "id": "scrape-GA4 — What's new-30",
       "cat": "ga4",
       "date": "2026-09-29",
       "title": "Improved app conversion management and reporting capabilities for Google…",
       "summary": "Ads customers We're extending our cross-channel reporting features and conversion management tools to support app conversions App conversions are now fully supported in your conversion reports, including performance, attribution analysis, a",
-      "src": "GA4 — What's new",
-      "url": "https://support.google.com/analytics/answer/9164320?hl=en",
-      "live": true
-    },
-    {
-      "id": "scrape-GA4 — What's new-29",
-      "cat": "ga4",
-      "date": "2026-09-21",
-      "title": "Hostname filters Google Analytics now supports Include data filters…",
-      "summary": "for hostnames, allowing you to create an allowlist of approved domains authorized to send event data to your property Previously, filtering was limited to Exclude filters, which required ongoing manual updates to keep up with new sources of",
       "src": "GA4 — What's new",
       "url": "https://support.google.com/analytics/answer/9164320?hl=en",
       "live": true
