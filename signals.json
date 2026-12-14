@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:28:07.652434+00:00",
+  "generated_at": "2026-12-14T20:45:57.786259+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 112,
@@ -121,17 +121,97 @@
   ],
   "signals": [
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "December 14, 2026",
+      "summary": "BigQuery Feature The BigQuery Pipelines & Connections page is generally available ( GA ). This unified page permanently replaces the separate Data transfers , Scheduling , and Scheduled queries pages in the navigation menu to provide a cent",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_14_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-14",
+      "title": "GA4 Now Deduplicates Imported Purchases by Transaction ID",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/ga4-now-deduplicates-imported-purchases-by-transaction-id-c2230a4ee759?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "How much ad budget should move to AI shopping in 2027?",
+      "summary": "Don’t shift retail media dollars to AI on hype alone. Use this framework to separate confirmed sales from inferred lift and price a test that proves value. The post How much ad budget should move to AI shopping in 2027? appeared first on Ma",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "Marketing on LinkedIn: What you need to know",
+      "summary": "Your guide to LinkedIn's tools, strategies and best practices. Updated with info on the new Creator Discovery feature. The post Marketing on LinkedIn: What you need to know appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/linkedin-the-marketers-guide/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "How to protect your data layer from martech vendor lock-in",
+      "summary": "Consolidation among customer data platforms and marketing clouds makes decoupled architectures and strict exit clauses essential for marketing ops. The post How to protect your data layer from martech vendor lock-in appeared first on MarTec",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "How cohort analysis can settle the churn debate",
+      "summary": "Your monthly churn rate can rise or fall even when customer behavior hasn't changed. Here's how to uncover what's really happening. The post How cohort analysis can settle the churn debate appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-cohort-analysis-can-settle-the-churn-debate/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-4",
+      "cat": "general",
+      "date": "2026-12-14",
+      "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
+      "summary": "AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/",
+      "live": true
+    },
+    {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-14",
+      "title": "Migrate your current users to a new app with App Replacement",
+      "summary": "Starting with iOS 27.2 and iPadOS 27.2, App Replacement lets you move your existing users to a new replacement app with the same purpose and functionality.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
-      "summary": "Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud will take ",
+      "summary": "Apigee API hub Feature Specification generation in API hub (Preview) API hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtim",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_11_2026",
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-11",
       "title": "Your job descriptions are an untapped marketing channel",
@@ -141,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-11",
       "title": "Marketers are cutting other investments to pay for AI",
@@ -151,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-11",
       "title": "Where your marketing team’s AI time savings go",
@@ -171,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -181,43 +261,13 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-0",
+      "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-10",
       "title": "GA4 Adds an Unassigned Imported Channel for Offline Events",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/ga4-adds-an-unassigned-imported-channel-for-offline-events-015c9d7d8e21?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-3",
-      "cat": "general",
-      "date": "2026-12-10",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves, according to two new surveys. The post The latest AI-powered martech news and releases appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-10",
-      "title": "How to bring discipline to vibe coding",
-      "summary": "These eight phases of the software development lifecycle bring structure to vibe coding, clarify team responsibilities, and reduce risk. The post How to bring discipline to vibe coding appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-to-bring-discipline-to-vibe-coding/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-10",
-      "title": "The ad industry is selling incrementality short",
-      "summary": "Better measurement can still lead to bad marketing decisions. Here’s how a narrow focus on incremental sales can undermine long-term growth. The post The ad industry is selling incrementality short appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/the-ad-industry-is-selling-incrementality-short/",
       "live": true
     },
     {
@@ -241,33 +291,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
       "summary": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about upgrading, see Upgrading Apigee hybrid to v1.16.16 . For information about new installati",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_09_2026",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-09",
-      "title": "How AI is changing brand strategy",
-      "summary": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-ai-is-changing-brand-strategy/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-09",
-      "title": "IAB releases framework for measuring gaming ad outcomes",
-      "summary": "The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first o",
-      "src": "MarTech.org",
-      "url": "https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/",
       "live": true
     },
     {
@@ -281,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -291,7 +321,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-08",
       "title": "Geographic Variables Come to GTM Web Containers",
@@ -301,7 +331,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-08",
       "title": "Hello Developer: December 2026",
@@ -321,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -331,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-07",
       "title": "Google Tags UK AI Search Clicks With googsrc",
@@ -351,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -361,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -371,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-12-04",
       "title": "How to Connect BigQuery to Azure Blob Storage With a Cross-Cloud Connection",
@@ -381,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -391,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": "Google Favourites Replaces Preferred Sources",
@@ -401,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-12-03",
       "title": "App Store Award winners announced",
@@ -421,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -431,7 +461,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
@@ -441,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
@@ -451,17 +481,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-12-02",
-      "title": "How to Connect BigQuery to Amazon S3 With a Cross-Cloud Connection",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/how-to-connect-bigquery-to-amazon-s3-with-a-cross-cloud-connection-86e5c0597583?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-01",
       "title": "December 01, 2026",
@@ -471,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-11-30",
       "title": "November 30, 2026",
@@ -481,13 +501,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-15",
-      "cat": "general",
+      "id": "live-BigQuery Release Notes-7",
+      "cat": "bigquery",
       "date": "2026-11-25",
       "title": "November 25, 2026",
-      "summary": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use BigQuery Omni. This feature is generally a",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_25_2026",
+      "summary": "Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use BigQuery Omni. This feature is generally available ",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_25_2026",
       "live": true
     },
     {
@@ -498,16 +518,6 @@
       "summary": "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and mod",
       "src": "EDPB — GDPR news",
       "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
-      "live": true
-    },
-    {
-      "id": "live-BigQuery Release Notes-7",
-      "cat": "bigquery",
-      "date": "2026-11-24",
-      "title": "November 24, 2026",
-      "summary": "Feature The following table-valued functions are now generally available (GA) in the query editor and as part of conversational analytics to help you analyze your data: ML.TREND : identify the directional trajectory of your data. ML.SEASONA",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026",
       "live": true
     },
     {
@@ -631,7 +641,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -681,7 +691,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -831,7 +841,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Announcing the Swift Student Challenge 2027",
@@ -841,7 +851,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Hello Developer: November 2026",
@@ -931,7 +941,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-11-04",
       "title": "Now available: Retention messages for subscriptions",
@@ -948,16 +958,6 @@
       "summary": "We’re excited to announce Adaptive Dark Mode in Safari 27.3 beta.",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-03",
-      "title": "Siri AI is now open to all developers",
-      "summary": "Starting today with the iOS 27.3, iPadOS 27.3, macOS 27.3, and visionOS 27.3 betas, a new Developer Preview enables any app to work directly with Siri AI.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=gdk2umrf",
       "live": true
     },
     {
