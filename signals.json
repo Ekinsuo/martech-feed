@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T15:20:52.326024+00:00",
+  "generated_at": "2026-12-16T21:50:28.838130+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 113,
+  "count": 112,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -26,7 +26,7 @@
       "name": "Looker Release Notes",
       "cat": "looker",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "name": "Looker Studio Release Notes",
@@ -121,6 +121,26 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-16",
+      "title": "December 16, 2026",
+      "summary": "AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Preview . You can create AlloyDB clusters with PostgreSQL 19 compatibility by using the Google Cloud CLI ( gcloud beta alloydb ) or the ",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_16_2026",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-2",
+      "cat": "sgtm",
+      "date": "2026-12-16",
+      "title": "BigQuery ObjectRef Now Works With Google Drive Files",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/bigquery-objectref-now-works-with-google-drive-files-0a474ba5ba40?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
       "id": "live-MarTech.org-0",
       "cat": "general",
       "date": "2026-12-16",
@@ -171,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-15",
       "title": "December 15, 2026",
@@ -251,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-14",
       "title": "December 14, 2026",
@@ -261,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-14",
       "title": "GA4 Now Deduplicates Imported Purchases by Transaction ID",
@@ -321,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-13",
       "title": "December 13, 2026",
@@ -331,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
@@ -351,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -361,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-10",
       "title": "GA4 Adds an Unassigned Imported Channel for Offline Events",
@@ -391,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -411,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -421,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-08",
       "title": "Geographic Variables Come to GTM Web Containers",
@@ -451,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -461,7 +481,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-07",
       "title": "Google Tags UK AI Search Clicks With googsrc",
@@ -481,7 +501,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -491,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -501,23 +521,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
       "summary": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have been removed from new Agent Platform Workbench VM and custom container images. Use ",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_03_2026",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-12-03",
-      "title": "Google Favourites Replaces Preferred Sources",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/google-favourites-replaces-preferred-sources-ba983195d7aa?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
@@ -541,33 +551,23 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
-      "cat": "general",
+      "id": "live-BigQuery Release Notes-7",
+      "cat": "bigquery",
       "date": "2026-12-02",
       "title": "December 02, 2026",
-      "summary": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring , api-gateway-backend-security-and-rate-limiting , api-gateway-mcp-server , and a",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "summary": "Feature You can view the data products that a Delta Sharing connection catalog has published to SAP Business Data Cloud (BDC), and unpublish them, in the Google Cloud console or with the gcloud biglake data-product-sharing unpublish command",
+      "src": "BigQuery Release Notes",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_02_2026",
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/google-analytics-ip-addresses-will-flow-to-linked-google-ads-accounts-from-1-february-2027-494d1456cf80?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-BigQuery Release Notes-7",
-      "cat": "bigquery",
-      "date": "2026-12-01",
-      "title": "December 01, 2026",
-      "summary": "Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Drive ObjectR",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
       "live": true
     },
     {
@@ -581,7 +581,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-1",
+      "id": "live-Looker Release Notes-2",
       "cat": "looker",
       "date": "2026-11-23",
       "title": "November 23, 2026",
@@ -591,7 +591,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-2",
+      "id": "live-Looker Release Notes-3",
       "cat": "looker",
       "date": "2026-11-20",
       "title": "November 20, 2026",
@@ -711,7 +711,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-3",
+      "id": "live-Looker Release Notes-4",
       "cat": "looker",
       "date": "2026-11-16",
       "title": "November 16, 2026",
@@ -741,7 +741,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-4",
+      "id": "live-Looker Release Notes-5",
       "cat": "looker",
       "date": "2026-11-15",
       "title": "November 15, 2026",
@@ -751,7 +751,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-5",
+      "id": "live-Looker Release Notes-6",
       "cat": "looker",
       "date": "2026-11-13",
       "title": "November 13, 2026",
@@ -801,7 +801,7 @@
       "live": true
     },
     {
-      "id": "live-Looker Release Notes-6",
+      "id": "live-Looker Release Notes-7",
       "cat": "looker",
       "date": "2026-11-11",
       "title": "November 11, 2026",
@@ -908,16 +908,6 @@
       "summary": "events Web measurement tags that subscribe to “page view on history change” events will be updated to record page views when a page is restored from the browser back/forward cache (bfcache), mirroring the behavior of these tags on non-cache",
       "src": "GTM / Tag Gateway — Release notes",
       "url": "https://support.google.com/tagmanager/answer/4620708?hl=en",
-      "live": true
-    },
-    {
-      "id": "live-Looker Release Notes-7",
-      "cat": "looker",
-      "date": "2026-11-06",
-      "title": "November 06, 2026",
-      "summary": "Deployment dates Announcement Looker 26.24 will roll out to Looker (original) instances on the following schedule: Expected deployment start: Sunday, November 8, 2026 Expected final deployment and download available: Tuesday, December 8, 20",
-      "src": "Looker Release Notes",
-      "url": "https://docs.cloud.google.com/looker/docs/release-notes#November_06_2026",
       "live": true
     },
     {
