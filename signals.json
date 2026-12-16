@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:53:34.383491+00:00",
+  "generated_at": "2026-12-16T00:18:14.091185+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 113,
@@ -121,7 +121,27 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-15",
+      "title": "December 15, 2026",
+      "summary": "Apigee API hub Feature Semantic cache and Model Armor metrics on the AI performance dashboard Added semantic cache and Model Armor metrics to the AI performance dashboard in Insights: Cache hit rate and Semantic cache effectiveness report h",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_15_2026",
+      "live": true
+    },
+    {
       "id": "live-Tim Hutton-0",
+      "cat": "sgtm",
+      "date": "2026-12-15",
+      "title": "BigQuery Custom Constraints Are Now Generally Available for Routines, Models and Access Policies",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/bigquery-custom-constraints-are-now-generally-available-for-routines-models-and-access-policies-3e3ed7e90626?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-15",
       "title": "Unsupported Google Tag Installs Get Upgraded to Tag Manager Containers in January 2027",
@@ -131,7 +151,57 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-15",
+      "title": "Where AI fits in social media (and where humans must lead)",
+      "summary": "Discover a practical front-end, back-end workflow for building standout social campaigns faster. The post Where AI fits in social media (and where humans must lead) appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-15",
+      "title": "Creatio brings agents into the field",
+      "summary": "New release brings AI Twins to Zoom, Outlook, and even CarPlay. Here's how MOps can set guardrails before agents touch live data. The post Creatio brings agents into the field appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/creatio-brings-agents-into-the-field/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-15",
+      "title": "Proving AI’s marketing impact when referral data disappears",
+      "summary": "Single metrics aren't proof of AI attribution. Discover how to combine customer surveys, branded search spikes, and visibility tracking. The post Proving AI’s marketing impact when referral data disappears appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
+      "live": true
+    },
+    {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-15",
+      "title": "Get ready with the latest beta releases",
+      "summary": "The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+      "live": true
+    },
+    {
+      "id": "live-EDPB — GDPR news-0",
+      "cat": "privacy",
+      "date": "2026-12-15",
+      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+      "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and moda",
+      "src": "EDPB — GDPR news",
+      "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-14",
       "title": "December 14, 2026",
@@ -141,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-14",
       "title": "GA4 Now Deduplicates Imported Purchases by Transaction ID",
@@ -151,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-14",
       "title": "How much ad budget should move to AI shopping in 2027?",
@@ -161,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-14",
       "title": "Marketing on LinkedIn: What you need to know",
@@ -171,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-14",
       "title": "How to protect your data layer from martech vendor lock-in",
@@ -181,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-14",
       "title": "How cohort analysis can settle the churn debate",
@@ -191,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-14",
       "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
@@ -211,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Scale your subscriptions with Group Purchases",
@@ -221,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Migrate your current users to a new app with App Replacement",
@@ -243,41 +313,21 @@
     {
       "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
+      "date": "2026-12-13",
+      "title": "December 13, 2026",
+      "summary": "Agent Platform Workbench Change 20261213-2230-rc0 Release Change 20261213-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Change The base Python kern",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_13_2026",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-4",
+      "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
       "summary": "Apigee API hub Feature Specification generation in API hub (Preview) API hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtim",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_11_2026",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-11",
-      "title": "Your job descriptions are an untapped marketing channel",
-      "summary": "Align marketing and HR to strengthen your brand and reach prospective employees and customers. The post Your job descriptions are an untapped marketing channel appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-11",
-      "title": "Marketers are cutting other investments to pay for AI",
-      "summary": "60% of marketers plan to shift existing budgets to fund AI in 2027, but many lack the financial measures to determine whether that will pay off. The post Marketers are cutting other investments to pay for AI appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-11",
-      "title": "Where your marketing team’s AI time savings go",
-      "summary": "AI frees up hours for marketing teams. Without a clear plan for that time, productivity gains may never reach the bottom line. The post Where your marketing team s AI time savings go appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/where-your-marketing-teams-ai-time-savings-go/",
       "live": true
     },
     {
@@ -291,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -301,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-10",
       "title": "GA4 Adds an Unassigned Imported Channel for Offline Events",
@@ -331,7 +381,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -351,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -361,7 +411,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-08",
       "title": "Geographic Variables Come to GTM Web Containers",
@@ -371,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-12-08",
       "title": "Hello Developer: December 2026",
@@ -391,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -401,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-07",
       "title": "Google Tags UK AI Search Clicks With googsrc",
@@ -421,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
@@ -431,7 +481,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-12-04",
       "title": "December 04, 2026",
@@ -441,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-03",
       "title": "December 03, 2026",
@@ -451,7 +501,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-12-03",
       "title": "Google Favourites Replaces Preferred Sources",
@@ -461,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-12-03",
       "title": "App Store Award winners announced",
@@ -481,7 +531,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-12-02",
       "title": "December 02, 2026",
@@ -491,7 +541,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-02",
       "title": "Google Analytics IP Addresses Will Flow to Linked Google Ads Accounts From 1 February 2027",
@@ -501,47 +551,17 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-12-02",
-      "title": "Search Console Adds Clicks and CTR for AI Overviews and AI Mode",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/search-console-adds-clicks-and-ctr-for-ai-overviews-and-ai-mode-28b87d3f8b4e?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-12",
-      "cat": "general",
-      "date": "2026-12-01",
-      "title": "December 01, 2026",
-      "summary": "Agent Platform Workbench Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Change Updated the Vertex A",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#December_01_2026",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-13",
-      "cat": "general",
-      "date": "2026-11-30",
-      "title": "November 30, 2026",
-      "summary": "Agent Platform Workbench Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a va",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#November_30_2026",
-      "live": true
-    },
-    {
       "id": "live-BigQuery Release Notes-7",
       "cat": "bigquery",
-      "date": "2026-11-25",
-      "title": "November 25, 2026",
-      "summary": "Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use BigQuery Omni. This feature is generally available ",
+      "date": "2026-12-01",
+      "title": "December 01, 2026",
+      "summary": "Feature You can now use Google Drive objects with ObjectRef values and the OBJ.LIST , OBJ.MAKE_REF , and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Drive ObjectR",
       "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_25_2026",
+      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-0",
+      "id": "live-EDPB — GDPR news-1",
       "cat": "privacy",
       "date": "2026-11-25",
       "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
@@ -571,7 +591,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-1",
+      "id": "live-EDPB — GDPR news-2",
       "cat": "privacy",
       "date": "2026-11-19",
       "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
@@ -581,7 +601,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-2",
+      "id": "live-EDPB — GDPR news-3",
       "cat": "privacy",
       "date": "2026-11-19",
       "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
@@ -591,7 +611,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-3",
+      "id": "live-EDPB — GDPR news-4",
       "cat": "privacy",
       "date": "2026-11-19",
       "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
@@ -621,7 +641,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-4",
+      "id": "live-EDPB — GDPR news-5",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
@@ -631,7 +651,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-5",
+      "id": "live-EDPB — GDPR news-6",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
@@ -641,23 +661,13 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-6",
+      "id": "live-EDPB — GDPR news-7",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
       "summary": "Background information Date of final decision: 07/10/2026 National case Controller: Centro Radiologico Madonna della Bruna S.r.l. Processor: MedStore Saronno S.r.l. Legal References: Article 5 (Principles relating to processing of personal ",
       "src": "EDPB — GDPR news",
       "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
-      "live": true
-    },
-    {
-      "id": "live-EDPB — GDPR news-7",
-      "cat": "privacy",
-      "date": "2026-11-18",
-      "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-      "summary": "Background information Date of final decision: 23/09/2026 Controller: Business School S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities",
-      "src": "EDPB — GDPR news",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en",
       "live": true
     },
     {
@@ -671,7 +681,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -721,7 +731,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -871,23 +881,13 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-11-10",
       "title": "Announcing the Swift Student Challenge 2027",
       "summary": "We’re thrilled to announce the Swift Student Challenge 2027. The Challenge provides the next generation of student developers the opportunity to showcase their creativity and coding skills by building app playgrounds with Swift.",
       "src": "Apple Developer News",
       "url": "https://developer.apple.com/news/?id=jkykd58d",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-10",
-      "title": "Hello Developer: November 2026",
-      "summary": "In this packed edition: Europe’s first Apple Developer Center, Touch on Mac, new App Review articles, a special event for spatial storytellers, and more.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=ow0j45ny",
       "live": true
     },
     {
