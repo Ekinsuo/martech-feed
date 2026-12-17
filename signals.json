@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:56:00.174217+00:00",
+  "generated_at": "2026-12-17T18:30:58.301518+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 112,
@@ -124,10 +124,110 @@
       "id": "live-Tim Hutton-0",
       "cat": "sgtm",
       "date": "2026-12-17",
+      "title": "BigQuery’s Recommendation Hub for Data Agents Is Generally Available",
+      "summary": "(no summary — open source)",
+      "src": "Tim Hutton",
+      "url": "https://timhuttonco.medium.com/bigquerys-recommendation-hub-for-data-agents-is-generally-available-91cb4e1ed28a?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-Tim Hutton-1",
+      "cat": "sgtm",
+      "date": "2026-12-17",
       "title": "Google Analytics Adds a Generative AI Report",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/google-analytics-adds-a-generative-ai-report-a65d5c24a9da?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-17",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board. The post The latest AI-powered martech news and releases appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-17",
+      "title": "HubSpot updates: The self-updating CRM takes shape",
+      "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound. The post HubSpot updates: The self-updating CRM takes shape appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-17",
+      "title": "‘Dear [First Name]’ is not personalization",
+      "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post Dear [First Name] is not personalization appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/dear-first-name-is-not-personalization/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-3",
+      "cat": "general",
+      "date": "2026-12-17",
+      "title": "AI referrals convert best, but agents still place few orders",
+      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/",
+      "live": true
+    },
+    {
+      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "cat": "privacy",
+      "date": "2026-12-17",
+      "title": "Threaded Animations in Safari 27.3",
+      "summary": "Safari 27.3 changes how WebKit runs CSS Animations, CSS Transitions and the Web Animations API.",
+      "src": "WebKit Blog (ITP / Safari)",
+      "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+      "live": true
+    },
+    {
+      "id": "live-EDPB — GDPR news-0",
+      "cat": "privacy",
+      "date": "2026-12-17",
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "summary": "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the a",
+      "src": "EDPB — GDPR news",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+      "live": true
+    },
+    {
+      "id": "live-EDPB — GDPR news-1",
+      "cat": "privacy",
+      "date": "2026-12-17",
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "summary": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: ",
+      "src": "EDPB — GDPR news",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+      "live": true
+    },
+    {
+      "id": "live-EDPB — GDPR news-2",
+      "cat": "privacy",
+      "date": "2026-12-17",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+      "summary": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decisi",
+      "src": "EDPB — GDPR news",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+      "live": true
+    },
+    {
+      "id": "live-EDPB — GDPR news-3",
+      "cat": "privacy",
+      "date": "2026-12-17",
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "summary": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal",
+      "src": "EDPB — GDPR news",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
       "live": true
     },
     {
@@ -141,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-3",
+      "id": "live-Tim Hutton-4",
       "cat": "sgtm",
       "date": "2026-12-16",
       "title": "BigQuery ObjectRef Now Works With Google Drive Files",
@@ -151,7 +251,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-16",
       "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
@@ -161,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-16",
       "title": "Which customer engagement decisions need to be in real time?",
@@ -171,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-16",
       "title": "Closing the AI judgment gap in early-career marketing talent",
@@ -181,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-16",
       "title": "Personalization vs. relevance: What marketers get wrong",
@@ -191,7 +291,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-0",
+      "id": "live-EDPB — GDPR news-4",
       "cat": "privacy",
       "date": "2026-12-16",
       "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
@@ -211,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-1",
+      "id": "live-Tim Hutton-2",
       "cat": "sgtm",
       "date": "2026-12-15",
       "title": "BigQuery Custom Constraints Are Now Generally Available for Routines, Models and Access Policies",
@@ -221,43 +321,13 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-2",
+      "id": "live-Tim Hutton-3",
       "cat": "sgtm",
       "date": "2026-12-15",
       "title": "Unsupported Google Tag Installs Get Upgraded to Tag Manager Containers in January 2027",
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/unsupported-google-tag-installs-get-upgraded-to-tag-manager-containers-in-january-2027-99b57e7ebf99?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-15",
-      "title": "Where AI fits in social media (and where humans must lead)",
-      "summary": "Discover a practical front-end, back-end workflow for building standout social campaigns faster. The post Where AI fits in social media (and where humans must lead) appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-15",
-      "title": "Creatio brings agents into the field",
-      "summary": "New release brings AI Twins to Zoom, Outlook, and even CarPlay. Here's how MOps can set guardrails before agents touch live data. The post Creatio brings agents into the field appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/creatio-brings-agents-into-the-field/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-15",
-      "title": "Proving AI’s marketing impact when referral data disappears",
-      "summary": "Single metrics aren't proof of AI attribution. Discover how to combine customer surveys, branded search spikes, and visibility tracking. The post Proving AI’s marketing impact when referral data disappears appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
       "live": true
     },
     {
@@ -271,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-1",
+      "id": "live-EDPB — GDPR news-5",
       "cat": "privacy",
       "date": "2026-12-15",
       "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
@@ -291,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-4",
+      "id": "live-Tim Hutton-5",
       "cat": "sgtm",
       "date": "2026-12-14",
       "title": "GA4 Now Deduplicates Imported Purchases by Transaction ID",
@@ -301,17 +371,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-14",
-      "title": "How much ad budget should move to AI shopping in 2027?",
-      "summary": "Don’t shift retail media dollars to AI on hype alone. Use this framework to separate confirmed sales from inferred lift and price a test that proves value. The post How much ad budget should move to AI shopping in 2027? appeared first on Ma",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/",
-      "live": true
-    },
-    {
-      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "id": "live-WebKit Blog (ITP / Safari)-1",
       "cat": "privacy",
       "date": "2026-12-14",
       "title": "WebKit Features for Safari 27.3",
@@ -391,7 +451,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-5",
+      "id": "live-Tim Hutton-6",
       "cat": "sgtm",
       "date": "2026-12-10",
       "title": "GA4 Adds an Unassigned Imported Channel for Offline Events",
@@ -401,7 +461,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-1",
+      "id": "live-WebKit Blog (ITP / Safari)-2",
       "cat": "privacy",
       "date": "2026-12-10",
       "title": "Release Notes for Safari Technology Preview 258",
@@ -451,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Tim Hutton-6",
+      "id": "live-Tim Hutton-7",
       "cat": "sgtm",
       "date": "2026-12-08",
       "title": "Geographic Variables Come to GTM Web Containers",
@@ -488,16 +548,6 @@
       "summary": "Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA) . You can protect skill payloads at rest in the us and eu locations with a Cloud KMS key that you manage, an",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
-      "live": true
-    },
-    {
-      "id": "live-Tim Hutton-7",
-      "cat": "sgtm",
-      "date": "2026-12-07",
-      "title": "Google Tags UK AI Search Clicks With googsrc",
-      "summary": "(no summary — open source)",
-      "src": "Tim Hutton",
-      "url": "https://timhuttonco.medium.com/google-tags-uk-ai-search-clicks-with-googsrc-15cd16afda2e?source=rss-dee55f7031b6------2",
       "live": true
     },
     {
@@ -571,7 +621,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-2",
+      "id": "live-EDPB — GDPR news-6",
       "cat": "privacy",
       "date": "2026-11-25",
       "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
@@ -601,7 +651,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-3",
+      "id": "live-EDPB — GDPR news-7",
       "cat": "privacy",
       "date": "2026-11-19",
       "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
@@ -611,27 +661,7 @@
       "live": true
     },
     {
-      "id": "live-EDPB — GDPR news-4",
-      "cat": "privacy",
-      "date": "2026-11-19",
-      "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
-      "summary": "Brussels, 19 November - The EDPB met on 17 November with Commissioners and representatives of the Data Protection Authorities (DPAs) from the countries and the international organisation with an EU adequacy decision. This gathering marked t",
-      "src": "EDPB — GDPR news",
-      "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
-      "live": true
-    },
-    {
-      "id": "live-EDPB — GDPR news-5",
-      "cat": "privacy",
-      "date": "2026-11-19",
-      "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-      "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: No",
-      "src": "EDPB — GDPR news",
-      "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-      "live": true
-    },
-    {
-      "id": "live-WebKit Blog (ITP / Safari)-2",
+      "id": "live-WebKit Blog (ITP / Safari)-3",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Global Privacy Control (GPC) WebKit API",
@@ -641,33 +671,13 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-3",
+      "id": "live-WebKit Blog (ITP / Safari)-4",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Release Notes for Safari Technology Preview 257",
       "summary": "Safari Technology Preview Release 257 is now available for download for macOS Golden Gate and macOS Tahoe.",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257/",
-      "live": true
-    },
-    {
-      "id": "live-EDPB — GDPR news-6",
-      "cat": "privacy",
-      "date": "2026-11-18",
-      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
-      "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Techpartner S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and ",
-      "src": "EDPB — GDPR news",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
-      "live": true
-    },
-    {
-      "id": "live-EDPB — GDPR news-7",
-      "cat": "privacy",
-      "date": "2026-11-18",
-      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-      "summary": "Background information Date of final decision: 13/11/2026 National case Controller: Meta Platforms Ireland Limited Decision: Administrative fine, Compliance order Key words: Fines, Online platforms Summary of the Decision Origin of the case",
-      "src": "EDPB — GDPR news",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en",
       "live": true
     },
     {
@@ -721,7 +731,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-4",
+      "id": "live-WebKit Blog (ITP / Safari)-5",
       "cat": "privacy",
       "date": "2026-11-16",
       "title": "Introducing spatial CSS: A developer preview",
@@ -781,7 +791,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-5",
+      "id": "live-WebKit Blog (ITP / Safari)-6",
       "cat": "privacy",
       "date": "2026-11-13",
       "title": "Safari on Apple HomeView",
@@ -931,7 +941,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-6",
+      "id": "live-WebKit Blog (ITP / Safari)-7",
       "cat": "privacy",
       "date": "2026-11-05",
       "title": "Release Notes for Safari Technology Preview 256",
@@ -958,16 +968,6 @@
       "summary": "Earlier this year, the Google Ads API started requiring multi-party approvals (MPA) when performing sensitive API actions. Starting the week of December 7, 2026 , we are introducing additional changes to improve the developer experience for",
       "src": "Google Ads Developer Blog",
       "url": "http://www.blogger.com/feeds/7815614485808579332/posts/default/3306495049686814357",
-      "live": true
-    },
-    {
-      "id": "live-WebKit Blog (ITP / Safari)-7",
-      "cat": "privacy",
-      "date": "2026-11-03",
-      "title": "Introducing Adaptive Dark Mode",
-      "summary": "We’re excited to announce Adaptive Dark Mode in Safari 27.3 beta.",
-      "src": "WebKit Blog (ITP / Safari)",
-      "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
       "live": true
     },
     {
