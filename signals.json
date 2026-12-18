@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T10:30:06.339441+00:00",
+  "generated_at": "2026-12-18T18:12:42.176758+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 113,
+  "count": 112,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -14,7 +14,7 @@
       "name": "BigQuery Release Notes",
       "cat": "bigquery",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "BigQuery ML Revision History",
@@ -121,6 +121,16 @@
   ],
   "signals": [
     {
+      "id": "live-Google Cloud — All release notes-0",
+      "cat": "general",
+      "date": "2026-12-18",
+      "title": "December 18, 2026",
+      "summary": "AI Hypercomputer Feature Preview : Before you create Flex-start virtual machine (VM) instances, you can view real-time resource availability and estimated wait durations across supported GPU machine types and locations. This information hel",
+      "src": "Google Cloud — All release notes",
+      "url": "https://docs.cloud.google.com/release-notes#December_18_2026",
+      "live": true
+    },
+    {
       "id": "live-Tim Hutton-1",
       "cat": "sgtm",
       "date": "2026-12-18",
@@ -128,6 +138,36 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/an-intro-to-vibe-coding-how-it-works-and-how-to-get-your-project-live-c57bb082d1af?source=rss-dee55f7031b6------2",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-18",
+      "title": "AI agent costs depend on the work they do and the way they do it",
+      "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on Mar",
+      "src": "MarTech.org",
+      "url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-18",
+      "title": "Why ad hoc creative requests slow down your marketing",
+      "summary": "Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-18",
+      "title": "6 questions to ask before setting 2027 marketing KPIs",
+      "summary": "Use these questions to separate success, diagnostic, and guardrail metrics that drive business outcomes. The post 6 questions to ask before setting 2027 marketing KPIs appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/",
       "live": true
     },
     {
@@ -141,7 +181,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-17",
       "title": "December 17, 2026",
@@ -171,7 +211,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-17",
       "title": "The latest AI-powered martech news and releases",
@@ -181,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-17",
       "title": "HubSpot updates: The self-updating CRM takes shape",
@@ -191,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-17",
       "title": "‘Dear [First Name]’ is not personalization",
@@ -201,7 +241,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-17",
       "title": "AI referrals convert best, but agents still place few orders",
@@ -271,7 +311,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-16",
       "title": "December 16, 2026",
@@ -291,43 +331,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-16",
       "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
       "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-16",
-      "title": "Which customer engagement decisions need to be in real time?",
-      "summary": "Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-16",
-      "title": "Closing the AI judgment gap in early-career marketing talent",
-      "summary": "AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-16",
-      "title": "Personalization vs. relevance: What marketers get wrong",
-      "summary": "Personalization isn't enough anymore, it's time to think about relevance. We sit down with Alexi Hatch, CMO at Acoustic, to discuss the distinction. The post Personalization vs. relevance: What marketers get wrong appeared first on MarTech ",
-      "src": "MarTech.org",
-      "url": "https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/",
       "live": true
     },
     {
@@ -341,7 +351,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-15",
       "title": "December 15, 2026",
@@ -391,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-14",
       "title": "December 14, 2026",
@@ -451,7 +461,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-13",
       "title": "December 13, 2026",
@@ -461,7 +471,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
@@ -481,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -521,7 +531,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -541,7 +551,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -571,7 +581,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -591,33 +601,13 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
       "summary": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and parsers (default, custom, and parser extensions) from the Log Types and Parsers pa",
       "src": "Google Cloud — All release notes",
       "url": "https://docs.cloud.google.com/release-notes#December_06_2026",
-      "live": true
-    },
-    {
-      "id": "live-Google Cloud — All release notes-13",
-      "cat": "general",
-      "date": "2026-12-04",
-      "title": "December 04, 2026",
-      "summary": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about upgrading, see Upgrading Apigee hybrid to v1.15.12 . For information about new installati",
-      "src": "Google Cloud — All release notes",
-      "url": "https://docs.cloud.google.com/release-notes#December_04_2026",
-      "live": true
-    },
-    {
-      "id": "live-BigQuery Release Notes-7",
-      "cat": "bigquery",
-      "date": "2026-12-03",
-      "title": "December 03, 2026",
-      "summary": "Feature The BigQuery Migration Service interactive SQL translator provides query optimization suggestions in the Google Cloud console to help reduce slot consumption and bytes scanned. This feature is in Preview .",
-      "src": "BigQuery Release Notes",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_03_2026",
       "live": true
     },
     {
