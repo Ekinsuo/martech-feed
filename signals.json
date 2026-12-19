@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:12:42.176758+00:00",
+  "generated_at": "2026-12-19T09:59:37.359983+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 112,
@@ -171,6 +171,26 @@
       "live": true
     },
     {
+      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "cat": "privacy",
+      "date": "2026-12-18",
+      "title": "Introducing ❮img controls❯ for Spatial Photos and Panoramas",
+      "summary": "Displaying spatial photos and immersive panoramas on the web is a lot easier in visionOS 27.",
+      "src": "WebKit Blog (ITP / Safari)",
+      "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "live": true
+    },
+    {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-18",
+      "title": "Dive into agentic coding",
+      "summary": "Explore what it takes to work effectively with agents.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/?id=35iax50x",
+      "live": true
+    },
+    {
       "id": "live-EDPB — GDPR news-0",
       "cat": "privacy",
       "date": "2026-12-18",
@@ -251,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-0",
+      "id": "live-WebKit Blog (ITP / Safari)-1",
       "cat": "privacy",
       "date": "2026-12-17",
       "title": "Release Notes for Safari Technology Preview 259",
@@ -261,7 +281,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-1",
+      "id": "live-WebKit Blog (ITP / Safari)-2",
       "cat": "privacy",
       "date": "2026-12-17",
       "title": "Threaded Animations in Safari 27.3",
@@ -381,7 +401,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-15",
       "title": "Get ready with the latest beta releases",
@@ -421,17 +441,17 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-2",
+      "id": "live-WebKit Blog (ITP / Safari)-3",
       "cat": "privacy",
       "date": "2026-12-14",
       "title": "WebKit Features for Safari 27.3",
-      "summary": "Safari 27.3 arrives today with support for Temporal in JavaScript; @function, if(), attr(), random-item(), and corner-shape in CSS; and popover=\"hint\", closedby, and interactive-widget in HTML — and much more, 87 new features and 435 bug fi",
+      "summary": "Safari 27.3 arrives today with support for Temporal in JavaScript; @function, if(), attr(), random-item(), and corner-shape in CSS; and popover=\"hint\", closedby, and interactive-widget in HTML — and much more, 90 new features and 435 bug fi",
       "src": "WebKit Blog (ITP / Safari)",
       "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Scale your subscriptions with Group Purchases",
@@ -441,7 +461,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Migrate your current users to a new app with App Replacement",
@@ -511,7 +531,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-3",
+      "id": "live-WebKit Blog (ITP / Safari)-4",
       "cat": "privacy",
       "date": "2026-12-10",
       "title": "Release Notes for Safari Technology Preview 258",
@@ -561,7 +581,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-12-08",
       "title": "Hello Developer: December 2026",
@@ -611,7 +631,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-12-03",
       "title": "App Store Award winners announced",
@@ -671,7 +691,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-4",
+      "id": "live-WebKit Blog (ITP / Safari)-5",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Global Privacy Control (GPC) WebKit API",
@@ -681,7 +701,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-5",
+      "id": "live-WebKit Blog (ITP / Safari)-6",
       "cat": "privacy",
       "date": "2026-11-18",
       "title": "Release Notes for Safari Technology Preview 257",
@@ -701,7 +721,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-11-17",
       "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
@@ -741,7 +761,7 @@
       "live": true
     },
     {
-      "id": "live-WebKit Blog (ITP / Safari)-6",
+      "id": "live-WebKit Blog (ITP / Safari)-7",
       "cat": "privacy",
       "date": "2026-11-16",
       "title": "Introducing spatial CSS: A developer preview",
@@ -751,7 +771,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-11-16",
       "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
@@ -798,16 +818,6 @@
       "summary": "Merge pull request #39 from JunghanYoon/fix/removing-reflecting-raw-response fix(apollo): Removing reflecting raw response",
       "src": "sGTM Pantheon (GitHub commits)",
       "url": "https://github.com/google-marketing-solutions/gps-sgtm-pantheon/commit/e3b45910639f7c1b50728edc9646280f3d6abd72",
-      "live": true
-    },
-    {
-      "id": "live-WebKit Blog (ITP / Safari)-7",
-      "cat": "privacy",
-      "date": "2026-11-13",
-      "title": "Safari on Apple HomeView",
-      "summary": "It’s not every day our browser begins a life on a whole new platform.",
-      "src": "WebKit Blog (ITP / Safari)",
-      "url": "https://webkit.org/blog/18608/safari-on-apple-homeview/",
       "live": true
     },
     {
@@ -898,16 +908,6 @@
       "summary": "test(harpocrates): add auth regression tests and migration guide Add HTTP handler unit tests in test_encrypt.js for missing Authorization header (401), empty Bearer token (401), authenticated POST (200), and CORS preflight (204), and docume",
       "src": "sGTM Pantheon (GitHub commits)",
       "url": "https://github.com/google-marketing-solutions/gps-sgtm-pantheon/commit/4b522b85ad4cb2a5e89367da588baf0265226169",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-10",
-      "title": "Announcing the Swift Student Challenge 2027",
-      "summary": "We’re thrilled to announce the Swift Student Challenge 2027. The Challenge provides the next generation of student developers the opportunity to showcase their creativity and coding skills by building app playgrounds with Swift.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=jkykd58d",
       "live": true
     },
     {
