@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T17:43:32.546742+00:00",
+  "generated_at": "2026-12-20T10:05:03.906079+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
-  "count": 112,
+  "count": 111,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -115,7 +115,7 @@
       "name": "sGTM — Release notes",
       "cat": "sgtm",
       "ok": true,
-      "items": 7,
+      "items": 6,
       "scraped": true
     }
   ],
@@ -1108,16 +1108,6 @@
       "summary": "Thanks to Giovani Ortolani Barbosa for reminding me about this possibility within Google Tag Manager and thus inspiring this blog post. If you&rsquo;re running server-side Google Tag Manager (SGTM), you&rsquo;re probably sending your Google",
       "src": "Simo Ahava",
       "url": "https://www.simoahava.com/gtmtips/split-ga-events-between-client-side-server-side-dispatch/",
-      "live": true
-    },
-    {
-      "id": "scrape-sGTM — Release notes-6",
-      "cat": "sgtm",
-      "date": "2026-07-22",
-      "title": ") Node.js version: 24.18.0 Updated base image version for security updates",
-      "summary": "4.3.0 (",
-      "src": "sGTM — Release notes",
-      "url": "https://developers.google.com/tag-platform/tag-manager/server-side/release-notes",
       "live": true
     },
     {
