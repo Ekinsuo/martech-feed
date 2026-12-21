@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:44:48.754586+00:00",
+  "generated_at": "2026-12-21T21:44:44.907803+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 111,
@@ -121,7 +121,37 @@
   ],
   "signals": [
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-21",
+      "title": "How to prepare your stack before deploying agentic AI",
+      "summary": "Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns. The post How to prepare your stack before deploying agentic AI appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-21",
+      "title": "Why it’s time for a customer bill of rights",
+      "summary": "Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity. The post Why it s time for a customer bill of rights appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/why-its-time-for-a-customer-bill-of-rights/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-2",
+      "cat": "general",
+      "date": "2026-12-21",
+      "title": "Stop automating work you should be eliminating",
+      "summary": "Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value. The post Stop automating work you should be eliminating appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/stop-automating-work-you-should-be-eliminating/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-2",
       "cat": "general",
       "date": "2026-12-18",
       "title": "December 18, 2026",
@@ -141,7 +171,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-18",
       "title": "AI agent costs depend on the work they do and the way they do it",
@@ -151,7 +181,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-18",
       "title": "Why ad hoc creative requests slow down your marketing",
@@ -161,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-18",
       "title": "6 questions to ask before setting 2027 marketing KPIs",
@@ -201,7 +231,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-1",
+      "id": "live-Google Cloud — All release notes-3",
       "cat": "general",
       "date": "2026-12-17",
       "title": "December 17, 2026",
@@ -231,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-17",
       "title": "The latest AI-powered martech news and releases",
@@ -241,33 +271,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-17",
       "title": "HubSpot updates: The self-updating CRM takes shape",
       "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound. The post HubSpot updates: The self-updating CRM takes shape appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-17",
-      "title": "‘Dear [First Name]’ is not personalization",
-      "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post Dear [First Name] is not personalization appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/dear-first-name-is-not-personalization/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-17",
-      "title": "AI referrals convert best, but agents still place few orders",
-      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/",
       "live": true
     },
     {
@@ -331,7 +341,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-2",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-16",
       "title": "December 16, 2026",
@@ -351,16 +361,6 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-16",
-      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
-      "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
-      "live": true
-    },
-    {
       "id": "live-EDPB — GDPR news-5",
       "cat": "privacy",
       "date": "2026-12-16",
@@ -371,7 +371,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-15",
       "title": "December 15, 2026",
@@ -421,7 +421,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-14",
       "title": "December 14, 2026",
@@ -481,7 +481,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-13",
       "title": "December 13, 2026",
@@ -491,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
@@ -511,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-10",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -551,7 +551,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-9",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -571,7 +571,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -601,7 +601,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
@@ -621,7 +621,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-12-06",
       "title": "December 06, 2026",
