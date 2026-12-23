@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:26:00.753875+00:00",
+  "generated_at": "2026-12-23T19:38:33.275304+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 111,
@@ -121,7 +121,27 @@
   ],
   "signals": [
     {
-      "id": "live-Google Cloud — All release notes-0",
+      "id": "live-MarTech.org-0",
+      "cat": "general",
+      "date": "2026-12-23",
+      "title": "Where should your next marketing dollar go?",
+      "summary": "Look beyond historical channel performance to identify where additional marketing spending can unlock growth. The post Where should your next marketing dollar go? appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
+      "live": true
+    },
+    {
+      "id": "live-MarTech.org-1",
+      "cat": "general",
+      "date": "2026-12-23",
+      "title": "3 predictions for brand marketing in 2027",
+      "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors. The post 3 predictions for brand marketing in 2027 appeared first on MarTech .",
+      "src": "MarTech.org",
+      "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
+      "live": true
+    },
+    {
+      "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-22",
       "title": "December 22, 2026",
@@ -131,7 +151,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-0",
+      "id": "live-MarTech.org-2",
       "cat": "general",
       "date": "2026-12-22",
       "title": "Why AI is making your GA4 traffic reports look wrong",
@@ -151,7 +171,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-1",
+      "id": "live-MarTech.org-3",
       "cat": "general",
       "date": "2026-12-21",
       "title": "How to prepare your stack before deploying agentic AI",
@@ -161,7 +181,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
+      "id": "live-MarTech.org-4",
       "cat": "general",
       "date": "2026-12-21",
       "title": "Why it’s time for a customer bill of rights",
@@ -171,7 +191,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-3",
+      "id": "live-MarTech.org-5",
       "cat": "general",
       "date": "2026-12-21",
       "title": "Stop automating work you should be eliminating",
@@ -181,7 +201,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-3",
+      "id": "live-Google Cloud — All release notes-4",
       "cat": "general",
       "date": "2026-12-18",
       "title": "December 18, 2026",
@@ -201,7 +221,7 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-4",
+      "id": "live-MarTech.org-6",
       "cat": "general",
       "date": "2026-12-18",
       "title": "AI agent costs depend on the work they do and the way they do it",
@@ -211,23 +231,13 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-5",
+      "id": "live-MarTech.org-7",
       "cat": "general",
       "date": "2026-12-18",
       "title": "Why ad hoc creative requests slow down your marketing",
       "summary": "Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .",
       "src": "MarTech.org",
       "url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-18",
-      "title": "6 questions to ask before setting 2027 marketing KPIs",
-      "summary": "Use these questions to separate success, diagnostic, and guardrail metrics that drive business outcomes. The post 6 questions to ask before setting 2027 marketing KPIs appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/",
       "live": true
     },
     {
@@ -261,7 +271,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-4",
+      "id": "live-Google Cloud — All release notes-5",
       "cat": "general",
       "date": "2026-12-17",
       "title": "December 17, 2026",
@@ -288,16 +298,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/google-analytics-adds-a-generative-ai-report-a65d5c24a9da?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-17",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board. The post The latest AI-powered martech news and releases appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
       "live": true
     },
     {
@@ -361,7 +361,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-5",
+      "id": "live-Google Cloud — All release notes-6",
       "cat": "general",
       "date": "2026-12-16",
       "title": "December 16, 2026",
@@ -391,7 +391,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-6",
+      "id": "live-Google Cloud — All release notes-7",
       "cat": "general",
       "date": "2026-12-15",
       "title": "December 15, 2026",
@@ -441,7 +441,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-7",
+      "id": "live-Google Cloud — All release notes-8",
       "cat": "general",
       "date": "2026-12-14",
       "title": "December 14, 2026",
@@ -501,7 +501,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-8",
+      "id": "live-Google Cloud — All release notes-9",
       "cat": "general",
       "date": "2026-12-13",
       "title": "December 13, 2026",
@@ -511,7 +511,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-10",
+      "id": "live-Google Cloud — All release notes-11",
       "cat": "general",
       "date": "2026-12-11",
       "title": "December 11, 2026",
@@ -531,7 +531,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-11",
+      "id": "live-Google Cloud — All release notes-12",
       "cat": "general",
       "date": "2026-12-10",
       "title": "December 10, 2026",
@@ -571,7 +571,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-12",
+      "id": "live-Google Cloud — All release notes-13",
       "cat": "general",
       "date": "2026-12-09",
       "title": "December 09, 2026",
@@ -591,7 +591,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-13",
+      "id": "live-Google Cloud — All release notes-14",
       "cat": "general",
       "date": "2026-12-08",
       "title": "December 08, 2026",
@@ -621,7 +621,7 @@
       "live": true
     },
     {
-      "id": "live-Google Cloud — All release notes-14",
+      "id": "live-Google Cloud — All release notes-15",
       "cat": "general",
       "date": "2026-12-07",
       "title": "December 07, 2026",
