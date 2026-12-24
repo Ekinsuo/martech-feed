@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:38:33.275304+00:00",
+  "generated_at": "2026-12-24T11:25:54.665884+00:00",
   "ok_sources": 15,
   "fail_sources": 3,
   "count": 111,
@@ -141,6 +141,16 @@
       "live": true
     },
     {
+      "id": "live-Apple Developer News-0",
+      "cat": "apple",
+      "date": "2026-12-23",
+      "title": "Age assurance frameworks and updates",
+      "summary": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.",
+      "src": "Apple Developer News",
+      "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+      "live": true
+    },
+    {
       "id": "live-Google Cloud — All release notes-1",
       "cat": "general",
       "date": "2026-12-22",
@@ -161,7 +171,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-0",
+      "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-22",
       "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
@@ -251,7 +261,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-1",
+      "id": "live-Apple Developer News-2",
       "cat": "apple",
       "date": "2026-12-18",
       "title": "Dive into agentic coding",
@@ -421,7 +431,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-2",
+      "id": "live-Apple Developer News-3",
       "cat": "apple",
       "date": "2026-12-15",
       "title": "Get ready with the latest beta releases",
@@ -471,7 +481,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-3",
+      "id": "live-Apple Developer News-4",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Scale your subscriptions with Group Purchases",
@@ -481,7 +491,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-4",
+      "id": "live-Apple Developer News-5",
       "cat": "apple",
       "date": "2026-12-14",
       "title": "Migrate your current users to a new app with App Replacement",
@@ -601,7 +611,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-5",
+      "id": "live-Apple Developer News-6",
       "cat": "apple",
       "date": "2026-12-08",
       "title": "Hello Developer: December 2026",
@@ -641,7 +651,7 @@
       "live": true
     },
     {
-      "id": "live-Apple Developer News-6",
+      "id": "live-Apple Developer News-7",
       "cat": "apple",
       "date": "2026-12-03",
       "title": "App Store Award winners announced",
@@ -728,16 +738,6 @@
       "summary": "to make it easier to set up conversion measurement If your property has active key events but no conversions, we now provide recommendations to create them. You'll see these suggestions on your Home page, in reports in the Advertising secti",
       "src": "GA4 — What's new",
       "url": "https://support.google.com/analytics/answer/9164320?hl=en",
-      "live": true
-    },
-    {
-      "id": "live-Apple Developer News-7",
-      "cat": "apple",
-      "date": "2026-11-17",
-      "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
-      "summary": "The App Store is designed to make it easy to sell your digital goods and services globally, with support for 43 currencies across 175 storefronts.",
-      "src": "Apple Developer News",
-      "url": "https://developer.apple.com/news/?id=4o5ie73a",
       "live": true
     },
     {
