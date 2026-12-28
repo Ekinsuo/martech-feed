@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T12:59:58.294068+00:00",
-  "ok_sources": 15,
-  "fail_sources": 3,
-  "count": 111,
+  "generated_at": "2026-12-28T23:26:25.222925+00:00",
+  "ok_sources": 14,
+  "fail_sources": 4,
+  "count": 103,
   "sources": [
     {
       "name": "Google Cloud — All release notes",
@@ -76,8 +76,9 @@
     {
       "name": "MarTech.org",
       "cat": "general",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "WebKit Blog (ITP / Safari)",
@@ -121,26 +122,6 @@
   ],
   "signals": [
     {
-      "id": "live-MarTech.org-0",
-      "cat": "general",
-      "date": "2026-12-23",
-      "title": "Where should your next marketing dollar go?",
-      "summary": "Look beyond historical channel performance to identify where additional marketing spending can unlock growth. The post Where should your next marketing dollar go? appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-1",
-      "cat": "general",
-      "date": "2026-12-23",
-      "title": "3 predictions for brand marketing in 2027",
-      "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors. The post 3 predictions for brand marketing in 2027 appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
-      "live": true
-    },
-    {
       "id": "live-Apple Developer News-0",
       "cat": "apple",
       "date": "2026-12-23",
@@ -161,16 +142,6 @@
       "live": true
     },
     {
-      "id": "live-MarTech.org-2",
-      "cat": "general",
-      "date": "2026-12-22",
-      "title": "Why AI is making your GA4 traffic reports look wrong",
-      "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition. The post Why AI is making your GA4 traffic reports look wrong appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
-      "live": true
-    },
-    {
       "id": "live-Apple Developer News-1",
       "cat": "apple",
       "date": "2026-12-22",
@@ -178,36 +149,6 @@
       "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
       "src": "Apple Developer News",
       "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-3",
-      "cat": "general",
-      "date": "2026-12-21",
-      "title": "How to prepare your stack before deploying agentic AI",
-      "summary": "Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns. The post How to prepare your stack before deploying agentic AI appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-4",
-      "cat": "general",
-      "date": "2026-12-21",
-      "title": "Why it’s time for a customer bill of rights",
-      "summary": "Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity. The post Why it s time for a customer bill of rights appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-its-time-for-a-customer-bill-of-rights/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-5",
-      "cat": "general",
-      "date": "2026-12-21",
-      "title": "Stop automating work you should be eliminating",
-      "summary": "Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value. The post Stop automating work you should be eliminating appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/stop-automating-work-you-should-be-eliminating/",
       "live": true
     },
     {
@@ -228,26 +169,6 @@
       "summary": "(no summary — open source)",
       "src": "Tim Hutton",
       "url": "https://timhuttonco.medium.com/an-intro-to-vibe-coding-how-it-works-and-how-to-get-your-project-live-c57bb082d1af?source=rss-dee55f7031b6------2",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-6",
-      "cat": "general",
-      "date": "2026-12-18",
-      "title": "AI agent costs depend on the work they do and the way they do it",
-      "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on Mar",
-      "src": "MarTech.org",
-      "url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
-      "live": true
-    },
-    {
-      "id": "live-MarTech.org-7",
-      "cat": "general",
-      "date": "2026-12-18",
-      "title": "Why ad hoc creative requests slow down your marketing",
-      "summary": "Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .",
-      "src": "MarTech.org",
-      "url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
       "live": true
     },
     {
